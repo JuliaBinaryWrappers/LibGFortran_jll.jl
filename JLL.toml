@@ -1,4 +1,4 @@
-version = "6.5.0"
+version = "6.5.1"
 format_version = "1.0"
 name = "LibGFortran"
 julia_compat = "1.10"
@@ -15,8 +15,8 @@ src_version = "6.5.0"
     treehash = "sha1:219fae36be15c6da19b625b030bbcc458e07611d"
 
         [[builds.artifact.download_sources]]
-        tarball_hash = "sha256:8fa5b59b072849c8db61f10767039c36508810429a6dabd0fc4732e83d8a7cb3"
-        url = "https://github.com/JuliaBinaryWrappers/LibGFortran_jll.jl/releases/download/LibGFortran-v6.5.0/LibGFortran.v6.5.0.i686-linux-gnu-libgfortran3.tar.gz"
+        tarball_hash = "sha256:05c697bf0f3a3815e86bf7e6d2f0e4f7840827f671abc1378d3140da85e9de9a"
+        url = "https://github.com/JuliaBinaryWrappers/LibGFortran_jll.jl/releases/download/LibGFortran-v6.5.1/LibGFortran.v6.5.1.i686-linux-gnu-libgfortran3.tar.gz"
 
     [[builds.licenses]]
     filename = "COPYING"
@@ -85,15 +85,15 @@ src_version = "6.5.0"
     treehash = "sha1:ced0bc7bf584f259fd08fe702dd2537810c83d96"
 
         [[builds.auxilliary_artifacts.extract_log.download_sources]]
-        tarball_hash = "sha256:fd991a4bbf8060e1b2e1e0b9143e97a3c2c1e0a4c35e27345ac402dea4d1d150"
-        url = "https://github.com/JuliaBinaryWrappers/LibGFortran_jll.jl/releases/download/LibGFortran-v6.5.0/LibGFortran-extract_log.v6.5.0.i686-linux-gnu-libgfortran3.tar.gz"
+        tarball_hash = "sha256:f81439c360887ab5af447e667462e315532796256ce7ebe5bc8f2a2b954bc24c"
+        url = "https://github.com/JuliaBinaryWrappers/LibGFortran_jll.jl/releases/download/LibGFortran-v6.5.1/LibGFortran-extract_log.v6.5.1.i686-linux-gnu-libgfortran3.tar.gz"
 
     [builds.auxilliary_artifacts.build_log]
     treehash = "sha1:109bd69a2df6154b031d272a46511d350ae73a2a"
 
         [[builds.auxilliary_artifacts.build_log.download_sources]]
-        tarball_hash = "sha256:23fcaf9a706a2374ccdf985bc880585fbb13cf8aa709232690da288df7627d03"
-        url = "https://github.com/JuliaBinaryWrappers/LibGFortran_jll.jl/releases/download/LibGFortran-v6.5.0/LibGFortran-build_log.v6.5.0.i686-linux-gnu-libgfortran3.tar.gz"
+        tarball_hash = "sha256:f4e9387564d621fb1dad39b8eb6aa12d5177a7aa8b249f9e0fd625773719cc06"
+        url = "https://github.com/JuliaBinaryWrappers/LibGFortran_jll.jl/releases/download/LibGFortran-v6.5.1/LibGFortran-build_log.v6.5.1.i686-linux-gnu-libgfortran3.tar.gz"
 
     [[builds.sources]]
     treehash = "sha1:7cc4d87769f169e5ed99a9c5e11d0d53ba4d5e3d"
@@ -126,8 +126,8 @@ src_version = "6.5.0"
     treehash = "sha1:d8b2393e5e9a508b62d87a61f44df0029c9fc8ab"
 
         [[builds.artifact.download_sources]]
-        tarball_hash = "sha256:2836072b62ee39360e596aa69708539047ba10a95057f95e9156461c1840133b"
-        url = "https://github.com/JuliaBinaryWrappers/LibGFortran_jll.jl/releases/download/LibGFortran-v6.5.0/LibGFortran.v6.5.0.aarch64-linux-gnu-libgfortran3.tar.gz"
+        tarball_hash = "sha256:ee09fa3b215585288119f18a93e94ecb5b3b8b8a135e4f9d27e02599937ffbd5"
+        url = "https://github.com/JuliaBinaryWrappers/LibGFortran_jll.jl/releases/download/LibGFortran-v6.5.1/LibGFortran.v6.5.1.aarch64-linux-gnu-libgfortran3.tar.gz"
 
     [[builds.licenses]]
     filename = "COPYING"
@@ -196,15 +196,15 @@ src_version = "6.5.0"
     treehash = "sha1:4650f5a1081febc862ad4a9d57ff3a9b3390e382"
 
         [[builds.auxilliary_artifacts.extract_log.download_sources]]
-        tarball_hash = "sha256:2b4420ccd3dabb9c7395492c448d7bbcf8a0ee4c417fb99bde5146c40870484d"
-        url = "https://github.com/JuliaBinaryWrappers/LibGFortran_jll.jl/releases/download/LibGFortran-v6.5.0/LibGFortran-extract_log.v6.5.0.aarch64-linux-gnu-libgfortran3.tar.gz"
+        tarball_hash = "sha256:b2cee70e1e5b84b5b5d2294450ee7a7463ae54c26f9647fca0b7dfdd466d19c3"
+        url = "https://github.com/JuliaBinaryWrappers/LibGFortran_jll.jl/releases/download/LibGFortran-v6.5.1/LibGFortran-extract_log.v6.5.1.aarch64-linux-gnu-libgfortran3.tar.gz"
 
     [builds.auxilliary_artifacts.build_log]
     treehash = "sha1:ab560f07607b1c2ecdb9ac0c2e15dfa43e696d64"
 
         [[builds.auxilliary_artifacts.build_log.download_sources]]
-        tarball_hash = "sha256:2212a92fdd948322d836488e1fad1bc2388d2fcecedc9ddd02b0a1fd2462d703"
-        url = "https://github.com/JuliaBinaryWrappers/LibGFortran_jll.jl/releases/download/LibGFortran-v6.5.0/LibGFortran-build_log.v6.5.0.aarch64-linux-gnu-libgfortran3.tar.gz"
+        tarball_hash = "sha256:0428f5365aeee520200840b34324d7ffe2f156fe48600f974a20d511cf2448d9"
+        url = "https://github.com/JuliaBinaryWrappers/LibGFortran_jll.jl/releases/download/LibGFortran-v6.5.1/LibGFortran-build_log.v6.5.1.aarch64-linux-gnu-libgfortran3.tar.gz"
 
     [[builds.sources]]
     treehash = "sha1:7cc4d87769f169e5ed99a9c5e11d0d53ba4d5e3d"
@@ -237,8 +237,8 @@ src_version = "6.5.0"
     treehash = "sha1:ef65890d0e81056004646b7d05692a2fed75fd5a"
 
         [[builds.artifact.download_sources]]
-        tarball_hash = "sha256:413c51d3bacfe74e626de3bd641fe1b970fffa86044a6cdfe1bbfa22e575e7fc"
-        url = "https://github.com/JuliaBinaryWrappers/LibGFortran_jll.jl/releases/download/LibGFortran-v6.5.0/LibGFortran.v6.5.0.armv6l-linux-gnueabihf-libgfortran3.tar.gz"
+        tarball_hash = "sha256:02438aa37410c4e329f5732c5a0dce0d3e0cd4adbceb995204ba3ace939ac2e3"
+        url = "https://github.com/JuliaBinaryWrappers/LibGFortran_jll.jl/releases/download/LibGFortran-v6.5.1/LibGFortran.v6.5.1.armv6l-linux-gnueabihf-libgfortran3.tar.gz"
 
     [[builds.licenses]]
     filename = "COPYING"
@@ -307,15 +307,15 @@ src_version = "6.5.0"
     treehash = "sha1:d9c37e836dc8c6aaebfb78d2eba8cd19fcbe8af0"
 
         [[builds.auxilliary_artifacts.extract_log.download_sources]]
-        tarball_hash = "sha256:d9c471b9a0d6a5f08cbe1b42e8c41828c5575a2584b2dd71cfb11fd307b9cff6"
-        url = "https://github.com/JuliaBinaryWrappers/LibGFortran_jll.jl/releases/download/LibGFortran-v6.5.0/LibGFortran-extract_log.v6.5.0.armv6l-linux-gnueabihf-libgfortran3.tar.gz"
+        tarball_hash = "sha256:4a16de52cb06e363c8aa37cd594f76e3731441a6b72554675a2178695cbd3210"
+        url = "https://github.com/JuliaBinaryWrappers/LibGFortran_jll.jl/releases/download/LibGFortran-v6.5.1/LibGFortran-extract_log.v6.5.1.armv6l-linux-gnueabihf-libgfortran3.tar.gz"
 
     [builds.auxilliary_artifacts.build_log]
     treehash = "sha1:ee984bcb9aeb32c0938a97b3cd2184f2e9b9e9b6"
 
         [[builds.auxilliary_artifacts.build_log.download_sources]]
-        tarball_hash = "sha256:c87639c67fa543aed5026980b86c6f23767d8ece57d8cdb9785792ee41a5b861"
-        url = "https://github.com/JuliaBinaryWrappers/LibGFortran_jll.jl/releases/download/LibGFortran-v6.5.0/LibGFortran-build_log.v6.5.0.armv6l-linux-gnueabihf-libgfortran3.tar.gz"
+        tarball_hash = "sha256:53f7376bdef20b29d9181d55a427d9097501002b18d2f9255e539fff44495a1c"
+        url = "https://github.com/JuliaBinaryWrappers/LibGFortran_jll.jl/releases/download/LibGFortran-v6.5.1/LibGFortran-build_log.v6.5.1.armv6l-linux-gnueabihf-libgfortran3.tar.gz"
 
     [[builds.sources]]
     treehash = "sha1:7cc4d87769f169e5ed99a9c5e11d0d53ba4d5e3d"
@@ -348,8 +348,8 @@ src_version = "6.5.0"
     treehash = "sha1:8d8c29f03f2c7f1f3ad4105ff2f57c3e77ff8099"
 
         [[builds.artifact.download_sources]]
-        tarball_hash = "sha256:5c23e491fcf1f7399490132a971546a87824505f4cc89959c20a91ef154b4a95"
-        url = "https://github.com/JuliaBinaryWrappers/LibGFortran_jll.jl/releases/download/LibGFortran-v6.5.0/LibGFortran.v6.5.0.armv7l-linux-gnueabihf-libgfortran3.tar.gz"
+        tarball_hash = "sha256:454d980677b3892b06a5e503ba732263814f95b69ba9c489d843812d2bd005b2"
+        url = "https://github.com/JuliaBinaryWrappers/LibGFortran_jll.jl/releases/download/LibGFortran-v6.5.1/LibGFortran.v6.5.1.armv7l-linux-gnueabihf-libgfortran3.tar.gz"
 
     [[builds.licenses]]
     filename = "COPYING"
@@ -418,15 +418,15 @@ src_version = "6.5.0"
     treehash = "sha1:f41579300e38a60bfa59033b02fd144fd642af09"
 
         [[builds.auxilliary_artifacts.extract_log.download_sources]]
-        tarball_hash = "sha256:928a2f598494d3602ff81852f185b8a4d250ec2c5476383ec9d0010dc77dd851"
-        url = "https://github.com/JuliaBinaryWrappers/LibGFortran_jll.jl/releases/download/LibGFortran-v6.5.0/LibGFortran-extract_log.v6.5.0.armv7l-linux-gnueabihf-libgfortran3.tar.gz"
+        tarball_hash = "sha256:739385d51d17f2675752c3b7abc98b1ef38f9e83187260d9d43fe4cda9d95113"
+        url = "https://github.com/JuliaBinaryWrappers/LibGFortran_jll.jl/releases/download/LibGFortran-v6.5.1/LibGFortran-extract_log.v6.5.1.armv7l-linux-gnueabihf-libgfortran3.tar.gz"
 
     [builds.auxilliary_artifacts.build_log]
     treehash = "sha1:81ff8979c62c4579451b51f658fd5f5ca8db72b2"
 
         [[builds.auxilliary_artifacts.build_log.download_sources]]
-        tarball_hash = "sha256:444fe67483c2dcb7421f743af309f7680d3787027b767f89d425763ae7668986"
-        url = "https://github.com/JuliaBinaryWrappers/LibGFortran_jll.jl/releases/download/LibGFortran-v6.5.0/LibGFortran-build_log.v6.5.0.armv7l-linux-gnueabihf-libgfortran3.tar.gz"
+        tarball_hash = "sha256:0c8300417dca8ee29c3416e89b6ab81804e8e01e3394cf658a32643a169e892b"
+        url = "https://github.com/JuliaBinaryWrappers/LibGFortran_jll.jl/releases/download/LibGFortran-v6.5.1/LibGFortran-build_log.v6.5.1.armv7l-linux-gnueabihf-libgfortran3.tar.gz"
 
     [[builds.sources]]
     treehash = "sha1:7cc4d87769f169e5ed99a9c5e11d0d53ba4d5e3d"
@@ -459,8 +459,8 @@ src_version = "6.5.0"
     treehash = "sha1:2175b86d59c82f8c71a04ab910b29a0a78b00771"
 
         [[builds.artifact.download_sources]]
-        tarball_hash = "sha256:63c0a4e3e6bc193f6e982d42d5d821883a0b0970c1984bbf11b385fa12dbc44f"
-        url = "https://github.com/JuliaBinaryWrappers/LibGFortran_jll.jl/releases/download/LibGFortran-v6.5.0/LibGFortran.v6.5.0.powerpc64le-linux-gnu-libgfortran3.tar.gz"
+        tarball_hash = "sha256:3aa10dd0046392b7b992c47f80403484fe7af80f985022b00ee7a6158267cbe4"
+        url = "https://github.com/JuliaBinaryWrappers/LibGFortran_jll.jl/releases/download/LibGFortran-v6.5.1/LibGFortran.v6.5.1.powerpc64le-linux-gnu-libgfortran3.tar.gz"
 
     [[builds.licenses]]
     filename = "COPYING"
@@ -529,15 +529,15 @@ src_version = "6.5.0"
     treehash = "sha1:41b20898b48ed01eb1fe3e62bd7d35390d4d3e4f"
 
         [[builds.auxilliary_artifacts.extract_log.download_sources]]
-        tarball_hash = "sha256:e7240bc1d30553b523ae0910b241ef59604ec92789a8f799fdccbdafb3dfcded"
-        url = "https://github.com/JuliaBinaryWrappers/LibGFortran_jll.jl/releases/download/LibGFortran-v6.5.0/LibGFortran-extract_log.v6.5.0.powerpc64le-linux-gnu-libgfortran3.tar.gz"
+        tarball_hash = "sha256:d0808cce4a7f4dbaf8aa4cd4d08d98f28d27badbb07e67133b88942d16e7c82a"
+        url = "https://github.com/JuliaBinaryWrappers/LibGFortran_jll.jl/releases/download/LibGFortran-v6.5.1/LibGFortran-extract_log.v6.5.1.powerpc64le-linux-gnu-libgfortran3.tar.gz"
 
     [builds.auxilliary_artifacts.build_log]
     treehash = "sha1:5a63e2e76b07e8133ab91849d3d7f91c0f5cc369"
 
         [[builds.auxilliary_artifacts.build_log.download_sources]]
-        tarball_hash = "sha256:4a5c51b3e30b829d853bdc6fd522c581300e86cedc539b5de23429b6bb7a1e76"
-        url = "https://github.com/JuliaBinaryWrappers/LibGFortran_jll.jl/releases/download/LibGFortran-v6.5.0/LibGFortran-build_log.v6.5.0.powerpc64le-linux-gnu-libgfortran3.tar.gz"
+        tarball_hash = "sha256:18f44d9f9bd7cc01d055e93337327d95d9ebe0679508326694909b1cbe7b71e6"
+        url = "https://github.com/JuliaBinaryWrappers/LibGFortran_jll.jl/releases/download/LibGFortran-v6.5.1/LibGFortran-build_log.v6.5.1.powerpc64le-linux-gnu-libgfortran3.tar.gz"
 
     [[builds.sources]]
     treehash = "sha1:7cc4d87769f169e5ed99a9c5e11d0d53ba4d5e3d"
@@ -570,8 +570,8 @@ src_version = "6.5.0"
     treehash = "sha1:62d17d43d8cf610d478b694e0d57737250e7805c"
 
         [[builds.artifact.download_sources]]
-        tarball_hash = "sha256:d1260bc7853d5d914e7bf46b032035872adf5f492ca4a4c944759e1ac635b075"
-        url = "https://github.com/JuliaBinaryWrappers/LibGFortran_jll.jl/releases/download/LibGFortran-v6.5.0/LibGFortran.v6.5.0.x86_64-linux-musl-libgfortran3.tar.gz"
+        tarball_hash = "sha256:e60154d440aec033a20335c2fe2d74c5f59528489372d00cfff11359a0593017"
+        url = "https://github.com/JuliaBinaryWrappers/LibGFortran_jll.jl/releases/download/LibGFortran-v6.5.1/LibGFortran.v6.5.1.x86_64-linux-musl-libgfortran3.tar.gz"
 
     [[builds.licenses]]
     filename = "COPYING"
@@ -640,15 +640,15 @@ src_version = "6.5.0"
     treehash = "sha1:be3b67f755aca0824473fbf09bf940b5b8eef69f"
 
         [[builds.auxilliary_artifacts.extract_log.download_sources]]
-        tarball_hash = "sha256:9d611426d63c34be27287c4bf45d2f8d5e91ff6996664d5b1d5184e04683cc5b"
-        url = "https://github.com/JuliaBinaryWrappers/LibGFortran_jll.jl/releases/download/LibGFortran-v6.5.0/LibGFortran-extract_log.v6.5.0.x86_64-linux-musl-libgfortran3.tar.gz"
+        tarball_hash = "sha256:9d08489425bf1244bd2ae326b8ece3a3be5379eabe7212d8efe2b913a0d0b70f"
+        url = "https://github.com/JuliaBinaryWrappers/LibGFortran_jll.jl/releases/download/LibGFortran-v6.5.1/LibGFortran-extract_log.v6.5.1.x86_64-linux-musl-libgfortran3.tar.gz"
 
     [builds.auxilliary_artifacts.build_log]
     treehash = "sha1:3b15b7d42636fab8ab8b5eda26354688b20d8655"
 
         [[builds.auxilliary_artifacts.build_log.download_sources]]
-        tarball_hash = "sha256:927cbb8d24420417d3e91c5f89c60b03ced06199690a1bdf9b2474e29e8973b9"
-        url = "https://github.com/JuliaBinaryWrappers/LibGFortran_jll.jl/releases/download/LibGFortran-v6.5.0/LibGFortran-build_log.v6.5.0.x86_64-linux-musl-libgfortran3.tar.gz"
+        tarball_hash = "sha256:2f2acfc584a09e5ec82ff1bb769163376d33002f798c8e77552560bd4d78cad6"
+        url = "https://github.com/JuliaBinaryWrappers/LibGFortran_jll.jl/releases/download/LibGFortran-v6.5.1/LibGFortran-build_log.v6.5.1.x86_64-linux-musl-libgfortran3.tar.gz"
 
     [[builds.sources]]
     treehash = "sha1:7cc4d87769f169e5ed99a9c5e11d0d53ba4d5e3d"
@@ -681,8 +681,8 @@ src_version = "6.5.0"
     treehash = "sha1:9e5171a016c5b2dcbf0f2d04a05d06c22d3a08f1"
 
         [[builds.artifact.download_sources]]
-        tarball_hash = "sha256:e96fc60320438197c94995c9a033f9de3b7c7cc331d30f4b5692e840fdb2faeb"
-        url = "https://github.com/JuliaBinaryWrappers/LibGFortran_jll.jl/releases/download/LibGFortran-v6.5.0/LibGFortran.v6.5.0.i686-linux-musl-libgfortran3.tar.gz"
+        tarball_hash = "sha256:413627edaade5dad08171eb4465b7e3e6eaf79c7eec48e35f5993b2d23c9be43"
+        url = "https://github.com/JuliaBinaryWrappers/LibGFortran_jll.jl/releases/download/LibGFortran-v6.5.1/LibGFortran.v6.5.1.i686-linux-musl-libgfortran3.tar.gz"
 
     [[builds.licenses]]
     filename = "COPYING"
@@ -751,15 +751,15 @@ src_version = "6.5.0"
     treehash = "sha1:5a0ccd3ffd03181c2af7402ecdcaf3ff301b4458"
 
         [[builds.auxilliary_artifacts.extract_log.download_sources]]
-        tarball_hash = "sha256:ffdfd4a55b0073e2425e122c45e4e146de1a485ae9beddc76d0dc506242ec087"
-        url = "https://github.com/JuliaBinaryWrappers/LibGFortran_jll.jl/releases/download/LibGFortran-v6.5.0/LibGFortran-extract_log.v6.5.0.i686-linux-musl-libgfortran3.tar.gz"
+        tarball_hash = "sha256:66df546bd8de52645d71e02d842a5934840239c0bf0b60b1c7c77e35d14cc9c2"
+        url = "https://github.com/JuliaBinaryWrappers/LibGFortran_jll.jl/releases/download/LibGFortran-v6.5.1/LibGFortran-extract_log.v6.5.1.i686-linux-musl-libgfortran3.tar.gz"
 
     [builds.auxilliary_artifacts.build_log]
     treehash = "sha1:87a91c6113c63dff5af1ab6a9c6396e8bba55ef3"
 
         [[builds.auxilliary_artifacts.build_log.download_sources]]
-        tarball_hash = "sha256:3d0df6f959343581c3d5ea6ffed1d0db09f3b88d4d9a7575e32af2d294aeea4b"
-        url = "https://github.com/JuliaBinaryWrappers/LibGFortran_jll.jl/releases/download/LibGFortran-v6.5.0/LibGFortran-build_log.v6.5.0.i686-linux-musl-libgfortran3.tar.gz"
+        tarball_hash = "sha256:25ed862b1a67e1c65ddd80ac2d57249ed5197e9a587db532dd873abc4407d9a2"
+        url = "https://github.com/JuliaBinaryWrappers/LibGFortran_jll.jl/releases/download/LibGFortran-v6.5.1/LibGFortran-build_log.v6.5.1.i686-linux-musl-libgfortran3.tar.gz"
 
     [[builds.sources]]
     treehash = "sha1:7cc4d87769f169e5ed99a9c5e11d0d53ba4d5e3d"
@@ -792,8 +792,8 @@ src_version = "6.5.0"
     treehash = "sha1:4b25c5d720f2358bd268f9e9b1c338b9d21922a8"
 
         [[builds.artifact.download_sources]]
-        tarball_hash = "sha256:898bb4f748e5ce714516a7b6927a953c06f543f81ae3dd6c230706414130eae4"
-        url = "https://github.com/JuliaBinaryWrappers/LibGFortran_jll.jl/releases/download/LibGFortran-v6.5.0/LibGFortran.v6.5.0.aarch64-linux-musl-libgfortran3.tar.gz"
+        tarball_hash = "sha256:69794cbc825b2c740d9fcc5a11c0e1da9f0c778290b00f9d6db1750b10b82177"
+        url = "https://github.com/JuliaBinaryWrappers/LibGFortran_jll.jl/releases/download/LibGFortran-v6.5.1/LibGFortran.v6.5.1.aarch64-linux-musl-libgfortran3.tar.gz"
 
     [[builds.licenses]]
     filename = "COPYING"
@@ -862,15 +862,15 @@ src_version = "6.5.0"
     treehash = "sha1:b1021369e90ee677bd948c51f668b408ce18d6e5"
 
         [[builds.auxilliary_artifacts.extract_log.download_sources]]
-        tarball_hash = "sha256:405c7e1256af1807bd251501b5cbdef4ddb74b46216f457f959538889e096483"
-        url = "https://github.com/JuliaBinaryWrappers/LibGFortran_jll.jl/releases/download/LibGFortran-v6.5.0/LibGFortran-extract_log.v6.5.0.aarch64-linux-musl-libgfortran3.tar.gz"
+        tarball_hash = "sha256:525ff28d070ba27495c79982827fa4b96a84781e14cf35d2dc1dfc3e2b53ae0f"
+        url = "https://github.com/JuliaBinaryWrappers/LibGFortran_jll.jl/releases/download/LibGFortran-v6.5.1/LibGFortran-extract_log.v6.5.1.aarch64-linux-musl-libgfortran3.tar.gz"
 
     [builds.auxilliary_artifacts.build_log]
     treehash = "sha1:485397194421438a95a5a42b7eb3132b0c1ce30a"
 
         [[builds.auxilliary_artifacts.build_log.download_sources]]
-        tarball_hash = "sha256:1490868c1ded88e6f10692b50c56393e9ab9b81dc3e5784c4d699cfdbea456c0"
-        url = "https://github.com/JuliaBinaryWrappers/LibGFortran_jll.jl/releases/download/LibGFortran-v6.5.0/LibGFortran-build_log.v6.5.0.aarch64-linux-musl-libgfortran3.tar.gz"
+        tarball_hash = "sha256:5586e27ff66db4f32a31a3e07d9bae99b6e7c6755209a09dd79a06ca27b5b42a"
+        url = "https://github.com/JuliaBinaryWrappers/LibGFortran_jll.jl/releases/download/LibGFortran-v6.5.1/LibGFortran-build_log.v6.5.1.aarch64-linux-musl-libgfortran3.tar.gz"
 
     [[builds.sources]]
     treehash = "sha1:7cc4d87769f169e5ed99a9c5e11d0d53ba4d5e3d"
@@ -903,8 +903,8 @@ src_version = "6.5.0"
     treehash = "sha1:856d493886733a818fd71612a006bc51ba0febbc"
 
         [[builds.artifact.download_sources]]
-        tarball_hash = "sha256:10549e46f7c7c4267553bd1f0a1996e4a3e13a54fe1eee0ae5ce70a1ab2c2d78"
-        url = "https://github.com/JuliaBinaryWrappers/LibGFortran_jll.jl/releases/download/LibGFortran-v6.5.0/LibGFortran.v6.5.0.armv6l-linux-musleabihf-libgfortran3.tar.gz"
+        tarball_hash = "sha256:bc8334fa44b5fd4e2b4207fcb26820499785e3d94c0f0a79c4188286bfce45f6"
+        url = "https://github.com/JuliaBinaryWrappers/LibGFortran_jll.jl/releases/download/LibGFortran-v6.5.1/LibGFortran.v6.5.1.armv6l-linux-musleabihf-libgfortran3.tar.gz"
 
     [[builds.licenses]]
     filename = "COPYING"
@@ -973,15 +973,15 @@ src_version = "6.5.0"
     treehash = "sha1:786ff8f7c902dbc59e6c785d6533c83a5d21db54"
 
         [[builds.auxilliary_artifacts.extract_log.download_sources]]
-        tarball_hash = "sha256:a0abaeee743322182dd5b73693ea2fb4106d1200cf7c6fba63e95eb7a1387f7d"
-        url = "https://github.com/JuliaBinaryWrappers/LibGFortran_jll.jl/releases/download/LibGFortran-v6.5.0/LibGFortran-extract_log.v6.5.0.armv6l-linux-musleabihf-libgfortran3.tar.gz"
+        tarball_hash = "sha256:246ca8979d1743f1c6eaa41b85bced6f41673162a1d0d9947edaba825cf27a1d"
+        url = "https://github.com/JuliaBinaryWrappers/LibGFortran_jll.jl/releases/download/LibGFortran-v6.5.1/LibGFortran-extract_log.v6.5.1.armv6l-linux-musleabihf-libgfortran3.tar.gz"
 
     [builds.auxilliary_artifacts.build_log]
     treehash = "sha1:adff5ea91112c7850a95db83bfdae8fd9eaa35bf"
 
         [[builds.auxilliary_artifacts.build_log.download_sources]]
-        tarball_hash = "sha256:d5155e46c06606dc81e04d8755bd30b211303155986a6b46e59c517935b164df"
-        url = "https://github.com/JuliaBinaryWrappers/LibGFortran_jll.jl/releases/download/LibGFortran-v6.5.0/LibGFortran-build_log.v6.5.0.armv6l-linux-musleabihf-libgfortran3.tar.gz"
+        tarball_hash = "sha256:abb31b145247fcc6d538b117874cfd8ba0f4cf3a39f6558c3f91764287297026"
+        url = "https://github.com/JuliaBinaryWrappers/LibGFortran_jll.jl/releases/download/LibGFortran-v6.5.1/LibGFortran-build_log.v6.5.1.armv6l-linux-musleabihf-libgfortran3.tar.gz"
 
     [[builds.sources]]
     treehash = "sha1:7cc4d87769f169e5ed99a9c5e11d0d53ba4d5e3d"
@@ -1014,8 +1014,8 @@ src_version = "6.5.0"
     treehash = "sha1:d5d6c6eb926a3b83adba3dcd78d4fb70b73b3eed"
 
         [[builds.artifact.download_sources]]
-        tarball_hash = "sha256:a856c48b3bef2cc265902f4fc95031aa284ba79e2da8148e1dea996785817348"
-        url = "https://github.com/JuliaBinaryWrappers/LibGFortran_jll.jl/releases/download/LibGFortran-v6.5.0/LibGFortran.v6.5.0.armv7l-linux-musleabihf-libgfortran3.tar.gz"
+        tarball_hash = "sha256:6ce3f2d2648804fa46710412e41afc0096cebb31b9c37eb0c60013e2a30c88f3"
+        url = "https://github.com/JuliaBinaryWrappers/LibGFortran_jll.jl/releases/download/LibGFortran-v6.5.1/LibGFortran.v6.5.1.armv7l-linux-musleabihf-libgfortran3.tar.gz"
 
     [[builds.licenses]]
     filename = "COPYING"
@@ -1084,15 +1084,15 @@ src_version = "6.5.0"
     treehash = "sha1:53ba161c642ef010564ab5509bc9ce271ace1bc1"
 
         [[builds.auxilliary_artifacts.extract_log.download_sources]]
-        tarball_hash = "sha256:c98a9164509c12f21f8d307bebc0e998c9b6119e1348817dff14859b679daa36"
-        url = "https://github.com/JuliaBinaryWrappers/LibGFortran_jll.jl/releases/download/LibGFortran-v6.5.0/LibGFortran-extract_log.v6.5.0.armv7l-linux-musleabihf-libgfortran3.tar.gz"
+        tarball_hash = "sha256:8cb49d51d86aba5858984004866661093c57f2946606a60d997058ffc97c1cba"
+        url = "https://github.com/JuliaBinaryWrappers/LibGFortran_jll.jl/releases/download/LibGFortran-v6.5.1/LibGFortran-extract_log.v6.5.1.armv7l-linux-musleabihf-libgfortran3.tar.gz"
 
     [builds.auxilliary_artifacts.build_log]
     treehash = "sha1:2bd4c0454ea66b02b52c4acc294cc7eac02ff114"
 
         [[builds.auxilliary_artifacts.build_log.download_sources]]
-        tarball_hash = "sha256:b6728d0db8010234d266c23f7227b46f802f2fca5c1c2177102512a8127b0487"
-        url = "https://github.com/JuliaBinaryWrappers/LibGFortran_jll.jl/releases/download/LibGFortran-v6.5.0/LibGFortran-build_log.v6.5.0.armv7l-linux-musleabihf-libgfortran3.tar.gz"
+        tarball_hash = "sha256:d077805da96225df1aa08cb4db38eb39d4d08a47808837439cef85f166f680d8"
+        url = "https://github.com/JuliaBinaryWrappers/LibGFortran_jll.jl/releases/download/LibGFortran-v6.5.1/LibGFortran-build_log.v6.5.1.armv7l-linux-musleabihf-libgfortran3.tar.gz"
 
     [[builds.sources]]
     treehash = "sha1:7cc4d87769f169e5ed99a9c5e11d0d53ba4d5e3d"
@@ -1125,8 +1125,8 @@ src_version = "6.5.0"
     treehash = "sha1:446716618213b51767c3fa97d6ef4a2608f5ec2e"
 
         [[builds.artifact.download_sources]]
-        tarball_hash = "sha256:9875b4907129cd2a7c07ccdaa625d1152422c81f47334c44c2f2c43eee14e81f"
-        url = "https://github.com/JuliaBinaryWrappers/LibGFortran_jll.jl/releases/download/LibGFortran-v6.5.0/LibGFortran.v6.5.0.x86_64-w64-mingw32-libgfortran3.tar.gz"
+        tarball_hash = "sha256:660c602d15f3ef42baa741e302e22f33ba0653dad50fe794463552017baa1116"
+        url = "https://github.com/JuliaBinaryWrappers/LibGFortran_jll.jl/releases/download/LibGFortran-v6.5.1/LibGFortran.v6.5.1.x86_64-w64-mingw32-libgfortran3.tar.gz"
 
     [[builds.licenses]]
     filename = "COPYING"
@@ -1195,15 +1195,15 @@ src_version = "6.5.0"
     treehash = "sha1:41d21be27b46fa70b30be855a5ce394f998949fa"
 
         [[builds.auxilliary_artifacts.extract_log.download_sources]]
-        tarball_hash = "sha256:2aa6a696198fd6a76d3879783e71e13fe91be7614e96fa37f9d48e0a39742518"
-        url = "https://github.com/JuliaBinaryWrappers/LibGFortran_jll.jl/releases/download/LibGFortran-v6.5.0/LibGFortran-extract_log.v6.5.0.x86_64-w64-mingw32-libgfortran3.tar.gz"
+        tarball_hash = "sha256:738c221378ba85b1236f5b42e7924b88645747ac68e7454845e9ccf43b443bff"
+        url = "https://github.com/JuliaBinaryWrappers/LibGFortran_jll.jl/releases/download/LibGFortran-v6.5.1/LibGFortran-extract_log.v6.5.1.x86_64-w64-mingw32-libgfortran3.tar.gz"
 
     [builds.auxilliary_artifacts.build_log]
     treehash = "sha1:83285f0063b9cffa8c17887064752829038cf2a5"
 
         [[builds.auxilliary_artifacts.build_log.download_sources]]
-        tarball_hash = "sha256:03cc8ecaaf16fd86709c51599e02720220df13e2b2b0483cd2a1dcd4a81ca26e"
-        url = "https://github.com/JuliaBinaryWrappers/LibGFortran_jll.jl/releases/download/LibGFortran-v6.5.0/LibGFortran-build_log.v6.5.0.x86_64-w64-mingw32-libgfortran3.tar.gz"
+        tarball_hash = "sha256:ac4991f82e50173b5b692c78beaa04674f8e45fa2d6e714c7d5bd02940d64915"
+        url = "https://github.com/JuliaBinaryWrappers/LibGFortran_jll.jl/releases/download/LibGFortran-v6.5.1/LibGFortran-build_log.v6.5.1.x86_64-w64-mingw32-libgfortran3.tar.gz"
 
     [[builds.sources]]
     treehash = "sha1:7cc4d87769f169e5ed99a9c5e11d0d53ba4d5e3d"
@@ -1236,8 +1236,8 @@ src_version = "6.5.0"
     treehash = "sha1:aa840c571365cbb411ab93a0eaaa56c418c37f9d"
 
         [[builds.artifact.download_sources]]
-        tarball_hash = "sha256:b72d3d6bcaaf2dc0b6b7947ede7d3e29f3bf60999b79bf6946d4cbc44616f462"
-        url = "https://github.com/JuliaBinaryWrappers/LibGFortran_jll.jl/releases/download/LibGFortran-v6.5.0/LibGFortran.v6.5.0.i686-w64-mingw32-libgfortran3.tar.gz"
+        tarball_hash = "sha256:9f046446d996b6f8f6af13a18b89c9a6df911af4fa7afdebb5b6d52dc59b2d10"
+        url = "https://github.com/JuliaBinaryWrappers/LibGFortran_jll.jl/releases/download/LibGFortran-v6.5.1/LibGFortran.v6.5.1.i686-w64-mingw32-libgfortran3.tar.gz"
 
     [[builds.licenses]]
     filename = "COPYING"
@@ -1306,15 +1306,15 @@ src_version = "6.5.0"
     treehash = "sha1:782902aac386bd5b24ba38e32e2b25ff4b7ce261"
 
         [[builds.auxilliary_artifacts.extract_log.download_sources]]
-        tarball_hash = "sha256:d46543a688ff58467d13ef871e0b39f050add590d3a37a5603a6683b63a4ff06"
-        url = "https://github.com/JuliaBinaryWrappers/LibGFortran_jll.jl/releases/download/LibGFortran-v6.5.0/LibGFortran-extract_log.v6.5.0.i686-w64-mingw32-libgfortran3.tar.gz"
+        tarball_hash = "sha256:761f573c4b2387a42aad9f4e53bff4353ee141b3bfe55e5c064bfd6164227a31"
+        url = "https://github.com/JuliaBinaryWrappers/LibGFortran_jll.jl/releases/download/LibGFortran-v6.5.1/LibGFortran-extract_log.v6.5.1.i686-w64-mingw32-libgfortran3.tar.gz"
 
     [builds.auxilliary_artifacts.build_log]
     treehash = "sha1:457563d45599704566bae06282a4b5b879edb7be"
 
         [[builds.auxilliary_artifacts.build_log.download_sources]]
-        tarball_hash = "sha256:47944a79ec9c28e3b534f464c622cb4402eacbf94fb99a3ac7510a4bc8d6be2d"
-        url = "https://github.com/JuliaBinaryWrappers/LibGFortran_jll.jl/releases/download/LibGFortran-v6.5.0/LibGFortran-build_log.v6.5.0.i686-w64-mingw32-libgfortran3.tar.gz"
+        tarball_hash = "sha256:385bfa9d5a226a755f197c77c9f9ba983f7c7f3cfe466f5e3605c339b58cdce0"
+        url = "https://github.com/JuliaBinaryWrappers/LibGFortran_jll.jl/releases/download/LibGFortran-v6.5.1/LibGFortran-build_log.v6.5.1.i686-w64-mingw32-libgfortran3.tar.gz"
 
     [[builds.sources]]
     treehash = "sha1:7cc4d87769f169e5ed99a9c5e11d0d53ba4d5e3d"
@@ -1347,8 +1347,8 @@ src_version = "6.5.0"
     treehash = "sha1:dc1473eebe6b0f9ea4172dfbdb6f99b64218a99e"
 
         [[builds.artifact.download_sources]]
-        tarball_hash = "sha256:409627e8b023ac54cf366799b9c66c9d834bc18181c733ac5af4eb30dfdb199e"
-        url = "https://github.com/JuliaBinaryWrappers/LibGFortran_jll.jl/releases/download/LibGFortran-v6.5.0/LibGFortran.v6.5.0.x86_64-apple-darwin14-libgfortran3.tar.gz"
+        tarball_hash = "sha256:c71d8dce9f04403ac2f5e769e54ba0fbf0a784e060c0bc179538bb3503b31cf7"
+        url = "https://github.com/JuliaBinaryWrappers/LibGFortran_jll.jl/releases/download/LibGFortran-v6.5.1/LibGFortran.v6.5.1.x86_64-apple-darwin14-libgfortran3.tar.gz"
 
     [[builds.licenses]]
     filename = "COPYING"
@@ -1417,15 +1417,15 @@ src_version = "6.5.0"
     treehash = "sha1:8ab8a613812951b40e0efb3cb248aa9edc8ac0da"
 
         [[builds.auxilliary_artifacts.extract_log.download_sources]]
-        tarball_hash = "sha256:0e0af39b461419059138d22a32d021198947789dff0c81b0e111dc2a94e1e03b"
-        url = "https://github.com/JuliaBinaryWrappers/LibGFortran_jll.jl/releases/download/LibGFortran-v6.5.0/LibGFortran-extract_log.v6.5.0.x86_64-apple-darwin14-libgfortran3.tar.gz"
+        tarball_hash = "sha256:bd3118dfd508cd3f5f384631139fbc4af41633ce2dd3a65f35c52b8dc6da1582"
+        url = "https://github.com/JuliaBinaryWrappers/LibGFortran_jll.jl/releases/download/LibGFortran-v6.5.1/LibGFortran-extract_log.v6.5.1.x86_64-apple-darwin14-libgfortran3.tar.gz"
 
     [builds.auxilliary_artifacts.build_log]
     treehash = "sha1:7d85b4b9452ca5a9835e3ea8543303e55f6fa956"
 
         [[builds.auxilliary_artifacts.build_log.download_sources]]
-        tarball_hash = "sha256:af6900722635ec89875f9f7ece38f079b2ea884d711cc21da59096885364c1fd"
-        url = "https://github.com/JuliaBinaryWrappers/LibGFortran_jll.jl/releases/download/LibGFortran-v6.5.0/LibGFortran-build_log.v6.5.0.x86_64-apple-darwin14-libgfortran3.tar.gz"
+        tarball_hash = "sha256:2b5163385d5256aac5a257d37524e5b405ab0ced79dec1564d0f1e5f7c9e9626"
+        url = "https://github.com/JuliaBinaryWrappers/LibGFortran_jll.jl/releases/download/LibGFortran-v6.5.1/LibGFortran-build_log.v6.5.1.x86_64-apple-darwin14-libgfortran3.tar.gz"
 
     [[builds.sources]]
     treehash = "sha1:7cc4d87769f169e5ed99a9c5e11d0d53ba4d5e3d"
@@ -1458,8 +1458,8 @@ src_version = "6.5.0"
     treehash = "sha1:7652d871399ac72cc253bd032aa6d0cd1e317e05"
 
         [[builds.artifact.download_sources]]
-        tarball_hash = "sha256:d3d75d5b6558e6727d459ff27d7a0080da0e59d095fbfead51643f34047d4da4"
-        url = "https://github.com/JuliaBinaryWrappers/LibGFortran_jll.jl/releases/download/LibGFortran-v6.5.0/LibGFortran.v6.5.0.x86_64-unknown-freebsd14.1-libgfortran3.tar.gz"
+        tarball_hash = "sha256:9751511cefbffe7061d2ae63572c421933edfb419db60b4377dfa3168fa2a6b7"
+        url = "https://github.com/JuliaBinaryWrappers/LibGFortran_jll.jl/releases/download/LibGFortran-v6.5.1/LibGFortran.v6.5.1.x86_64-unknown-freebsd14.1-libgfortran3.tar.gz"
 
     [[builds.licenses]]
     filename = "COPYING"
@@ -1528,15 +1528,15 @@ src_version = "6.5.0"
     treehash = "sha1:7b2d77eefe338698c6579f2714be297827a1b1b5"
 
         [[builds.auxilliary_artifacts.extract_log.download_sources]]
-        tarball_hash = "sha256:71e953bc68c827b41054c4a5b9fbedb8371cedc01b9fa3f4ba4713f9d248bb5c"
-        url = "https://github.com/JuliaBinaryWrappers/LibGFortran_jll.jl/releases/download/LibGFortran-v6.5.0/LibGFortran-extract_log.v6.5.0.x86_64-unknown-freebsd14.1-libgfortran3.tar.gz"
+        tarball_hash = "sha256:568b0a1d54b9f913e185a5f903649e2f2fecf7ceb7c76074ea50a17991fc9031"
+        url = "https://github.com/JuliaBinaryWrappers/LibGFortran_jll.jl/releases/download/LibGFortran-v6.5.1/LibGFortran-extract_log.v6.5.1.x86_64-unknown-freebsd14.1-libgfortran3.tar.gz"
 
     [builds.auxilliary_artifacts.build_log]
     treehash = "sha1:2ecb44200a3b77110818d0bc562063fbbb6ad9d5"
 
         [[builds.auxilliary_artifacts.build_log.download_sources]]
-        tarball_hash = "sha256:bca5c2453d3a8d16ce5d1f08654a69c7d37b4701004cffa6c21719152bacbe09"
-        url = "https://github.com/JuliaBinaryWrappers/LibGFortran_jll.jl/releases/download/LibGFortran-v6.5.0/LibGFortran-build_log.v6.5.0.x86_64-unknown-freebsd14.1-libgfortran3.tar.gz"
+        tarball_hash = "sha256:f5a689116e95263e88dba9f22897f1d1733cde2485d8f3ceab6e7e18b680bee4"
+        url = "https://github.com/JuliaBinaryWrappers/LibGFortran_jll.jl/releases/download/LibGFortran-v6.5.1/LibGFortran-build_log.v6.5.1.x86_64-unknown-freebsd14.1-libgfortran3.tar.gz"
 
     [[builds.sources]]
     treehash = "sha1:7cc4d87769f169e5ed99a9c5e11d0d53ba4d5e3d"
@@ -1569,8 +1569,8 @@ src_version = "6.5.0"
     treehash = "sha1:2ccc8dcad64c7a214e6c5ffd8d424d55b608aa4a"
 
         [[builds.artifact.download_sources]]
-        tarball_hash = "sha256:0d864133fbe76a88268e7098ab75613786a05fba8017fba4e5d38e59cdd36038"
-        url = "https://github.com/JuliaBinaryWrappers/LibGFortran_jll.jl/releases/download/LibGFortran-v6.5.0/LibGFortran.v6.5.0.aarch64-unknown-freebsd14.1-libgfortran3.tar.gz"
+        tarball_hash = "sha256:13cd8ed9f01ae214b122f101512e9f0accfc20a426d85cda6d2a69b627ea3dc1"
+        url = "https://github.com/JuliaBinaryWrappers/LibGFortran_jll.jl/releases/download/LibGFortran-v6.5.1/LibGFortran.v6.5.1.aarch64-unknown-freebsd14.1-libgfortran3.tar.gz"
 
     [[builds.licenses]]
     filename = "COPYING"
@@ -1639,15 +1639,15 @@ src_version = "6.5.0"
     treehash = "sha1:612fa7b88930d1cb27e56b796d127e65532ec95a"
 
         [[builds.auxilliary_artifacts.extract_log.download_sources]]
-        tarball_hash = "sha256:4f2f5b3b92a667efe678e38bee636803a469db95fed2452465519429964e9fad"
-        url = "https://github.com/JuliaBinaryWrappers/LibGFortran_jll.jl/releases/download/LibGFortran-v6.5.0/LibGFortran-extract_log.v6.5.0.aarch64-unknown-freebsd14.1-libgfortran3.tar.gz"
+        tarball_hash = "sha256:a80e658bc5791cd9cb020e0ab90e916bb684810029c42e1358de18a559769e73"
+        url = "https://github.com/JuliaBinaryWrappers/LibGFortran_jll.jl/releases/download/LibGFortran-v6.5.1/LibGFortran-extract_log.v6.5.1.aarch64-unknown-freebsd14.1-libgfortran3.tar.gz"
 
     [builds.auxilliary_artifacts.build_log]
     treehash = "sha1:e31c3c7ee3e7d3ed387bac38b9116ae98012cca8"
 
         [[builds.auxilliary_artifacts.build_log.download_sources]]
-        tarball_hash = "sha256:5b700488334d68c5c22aa352d4a8a3f24b9cd2986841f7c909eb7f6a305e0b0e"
-        url = "https://github.com/JuliaBinaryWrappers/LibGFortran_jll.jl/releases/download/LibGFortran-v6.5.0/LibGFortran-build_log.v6.5.0.aarch64-unknown-freebsd14.1-libgfortran3.tar.gz"
+        tarball_hash = "sha256:575e3095c52d6beaf00762c60e5b83f60939080e93f990bb2232da2f6be6f1a6"
+        url = "https://github.com/JuliaBinaryWrappers/LibGFortran_jll.jl/releases/download/LibGFortran-v6.5.1/LibGFortran-build_log.v6.5.1.aarch64-unknown-freebsd14.1-libgfortran3.tar.gz"
 
     [[builds.sources]]
     treehash = "sha1:7cc4d87769f169e5ed99a9c5e11d0d53ba4d5e3d"
@@ -1680,8 +1680,8 @@ src_version = "6.5.0"
     treehash = "sha1:a46d3442a3e50a06e30baeb3ee1ddc59164736a6"
 
         [[builds.artifact.download_sources]]
-        tarball_hash = "sha256:1ee8f38a1f829a6017a189e002d571a73b491675d482a61f594a71483b74bf58"
-        url = "https://github.com/JuliaBinaryWrappers/LibGFortran_jll.jl/releases/download/LibGFortran-v6.5.0/LibGFortran.v6.5.0.x86_64-linux-gnu-libgfortran3.tar.gz"
+        tarball_hash = "sha256:8921007403de4a00646bb6b8cd90a314ec9a7e955d0bc334b99d11ddb15717ce"
+        url = "https://github.com/JuliaBinaryWrappers/LibGFortran_jll.jl/releases/download/LibGFortran-v6.5.1/LibGFortran.v6.5.1.x86_64-linux-gnu-libgfortran3.tar.gz"
 
     [[builds.licenses]]
     filename = "COPYING"
@@ -1750,15 +1750,15 @@ src_version = "6.5.0"
     treehash = "sha1:c78d8a0fd00fa4f7bd98882f267ee1aa33357eca"
 
         [[builds.auxilliary_artifacts.extract_log.download_sources]]
-        tarball_hash = "sha256:47b4fd0ba71056a1bb22957cd16c8b5991cbfec36795b2cabee920d5761ad8d6"
-        url = "https://github.com/JuliaBinaryWrappers/LibGFortran_jll.jl/releases/download/LibGFortran-v6.5.0/LibGFortran-extract_log.v6.5.0.x86_64-linux-gnu-libgfortran3.tar.gz"
+        tarball_hash = "sha256:a2341e2ec04dd4a578ce1854328df2936334108d3458d450bb2de5e566b9952c"
+        url = "https://github.com/JuliaBinaryWrappers/LibGFortran_jll.jl/releases/download/LibGFortran-v6.5.1/LibGFortran-extract_log.v6.5.1.x86_64-linux-gnu-libgfortran3.tar.gz"
 
     [builds.auxilliary_artifacts.build_log]
     treehash = "sha1:f00066d42fe788bc8fa5ce49d07f37466258cb50"
 
         [[builds.auxilliary_artifacts.build_log.download_sources]]
-        tarball_hash = "sha256:aa1772fa015181cf308318661af63de5bf6e58fbc22123194ddfb25ddb8482ee"
-        url = "https://github.com/JuliaBinaryWrappers/LibGFortran_jll.jl/releases/download/LibGFortran-v6.5.0/LibGFortran-build_log.v6.5.0.x86_64-linux-gnu-libgfortran3.tar.gz"
+        tarball_hash = "sha256:fcd2764dcff5e8e00eea2e593f35dff84f5618136636361337c3803c549f3832"
+        url = "https://github.com/JuliaBinaryWrappers/LibGFortran_jll.jl/releases/download/LibGFortran-v6.5.1/LibGFortran-build_log.v6.5.1.x86_64-linux-gnu-libgfortran3.tar.gz"
 
     [[builds.sources]]
     treehash = "sha1:7cc4d87769f169e5ed99a9c5e11d0d53ba4d5e3d"
