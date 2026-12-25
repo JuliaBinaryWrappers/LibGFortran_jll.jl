@@ -1,590 +1,590 @@
 [[LibGFortran]]
 arch = "aarch64"
-git-tree-sha1 = "423cdb91b9a63e9ae3601061f291fd9b2694ba87"
+git-tree-sha1 = "7491141fc217657dad8db6c89a595d3f6dee6a71"
 libgfortran_version = "5.0.0"
 os = "macos"
 os_version = "20.0.0"
 
     [[LibGFortran.download]]
-    sha256 = "4235e6b028a45fafc5aec037d1feaf8ad5b267ebb63fd4b336b188194505a23c"
-    url = "https://github.com/JuliaBinaryWrappers/LibGFortran_jll.jl/releases/download/LibGFortran-v15.3.0/LibGFortran.v15.3.0.aarch64-apple-darwin20-libgfortran5.tar.gz"
+    sha256 = "425150866fb0e3c197f7de776cf9855ef7242807194e45744d9399109f7921e1"
+    url = "https://github.com/JuliaBinaryWrappers/LibGFortran_jll.jl/releases/download/LibGFortran-v14.4.2/LibGFortran.v14.4.2.aarch64-apple-darwin20-libgfortran5.tar.gz"
 [[LibGFortran]]
 arch = "aarch64"
-git-tree-sha1 = "84214a7460b3ac2636fc2ab32fbeb58cce8d93dd"
+git-tree-sha1 = "3e8e541de484730db835629baf1da725548f2d45"
 libc = "glibc"
 libgfortran_version = "5.0.0"
 os = "linux"
 
     [[LibGFortran.download]]
-    sha256 = "cad97576b122dd04e8ecd10bc8bd66c919e66e873b22588ff8687cb13b85360a"
-    url = "https://github.com/JuliaBinaryWrappers/LibGFortran_jll.jl/releases/download/LibGFortran-v15.3.0/LibGFortran.v15.3.0.aarch64-linux-gnu-libgfortran5.tar.gz"
+    sha256 = "164f4ee0ac6472bc9cb12a5c842bad885dd6bf7811e5911bf9d23aa1502fafc8"
+    url = "https://github.com/JuliaBinaryWrappers/LibGFortran_jll.jl/releases/download/LibGFortran-v14.4.2/LibGFortran.v14.4.2.aarch64-linux-gnu-libgfortran5.tar.gz"
 [[LibGFortran]]
 arch = "aarch64"
-git-tree-sha1 = "a790665f53c5073ae855fa6a95637e6d505a5d14"
+git-tree-sha1 = "ffc13529cd1803c01041448d61b29c9def9ed6aa"
 libc = "musl"
 libgfortran_version = "5.0.0"
 os = "linux"
 
     [[LibGFortran.download]]
-    sha256 = "f476cb39c9d70cf3ed0de137a38221e4aa23ec34db00ae5817dafc6fa0c71b55"
-    url = "https://github.com/JuliaBinaryWrappers/LibGFortran_jll.jl/releases/download/LibGFortran-v15.3.0/LibGFortran.v15.3.0.aarch64-linux-musl-libgfortran5.tar.gz"
+    sha256 = "7af6a8ab36d1d6cb640aed9d0f9a2dda3c9a2cd77945f9a492cfe8c960e0927e"
+    url = "https://github.com/JuliaBinaryWrappers/LibGFortran_jll.jl/releases/download/LibGFortran-v14.4.2/LibGFortran.v14.4.2.aarch64-linux-musl-libgfortran5.tar.gz"
 [[LibGFortran]]
 arch = "aarch64"
-git-tree-sha1 = "30f5c6295c4565a3b16e06670a4aaa6bffde6d82"
+git-tree-sha1 = "b68c985c013467b998c9014fbac71f2e19daf82c"
 libgfortran_version = "5.0.0"
 os = "freebsd"
 os_version = "14.1.0"
 
     [[LibGFortran.download]]
-    sha256 = "8ae22c9cb6f08c32a6cc862be0078b91d628ddc22a5c4222ed62434df5aaf0ea"
-    url = "https://github.com/JuliaBinaryWrappers/LibGFortran_jll.jl/releases/download/LibGFortran-v15.3.0/LibGFortran.v15.3.0.aarch64-unknown-freebsd14.1-libgfortran5.tar.gz"
+    sha256 = "0384cc1cd0de19e14f633a1433d8f248b926ef8d155cfe852d8497a8d1b08c7d"
+    url = "https://github.com/JuliaBinaryWrappers/LibGFortran_jll.jl/releases/download/LibGFortran-v14.4.2/LibGFortran.v14.4.2.aarch64-unknown-freebsd14.1-libgfortran5.tar.gz"
 [[LibGFortran]]
 arch = "armv6l"
 call_abi = "eabihf"
-git-tree-sha1 = "920430f89a48f880f5a502a90ac878c4c25ef9dd"
+git-tree-sha1 = "cde00ce06868af908d8ebac5e0f599433d74ca05"
 libc = "glibc"
 libgfortran_version = "5.0.0"
 os = "linux"
 
     [[LibGFortran.download]]
-    sha256 = "b23b1dadeb9af540f72f50edb704d4214dd551c9e858d3d9554407aabbdc462c"
-    url = "https://github.com/JuliaBinaryWrappers/LibGFortran_jll.jl/releases/download/LibGFortran-v15.3.0/LibGFortran.v15.3.0.armv6l-linux-gnueabihf-libgfortran5.tar.gz"
+    sha256 = "e19c4308a6392b9b0f8d9419925595170516c21a289b56d8b361c74a7ea4fb8c"
+    url = "https://github.com/JuliaBinaryWrappers/LibGFortran_jll.jl/releases/download/LibGFortran-v14.4.2/LibGFortran.v14.4.2.armv6l-linux-gnueabihf-libgfortran5.tar.gz"
 [[LibGFortran]]
 arch = "armv6l"
 call_abi = "eabihf"
-git-tree-sha1 = "7d0ee59081e47826ed26756a108c359fe1f61c17"
+git-tree-sha1 = "26539815686de8a1ad80630f6bb5c2d92e424b56"
 libc = "musl"
 libgfortran_version = "5.0.0"
 os = "linux"
 
     [[LibGFortran.download]]
-    sha256 = "c9ee141a33718d9e1d4bc12f513dc0352a31cfe246f119bac4b742c595d44300"
-    url = "https://github.com/JuliaBinaryWrappers/LibGFortran_jll.jl/releases/download/LibGFortran-v15.3.0/LibGFortran.v15.3.0.armv6l-linux-musleabihf-libgfortran5.tar.gz"
+    sha256 = "e936a7fcf42c9b39da3bc216d16d266ad0dbaa3a0140fd695d59c02b9bdd0d32"
+    url = "https://github.com/JuliaBinaryWrappers/LibGFortran_jll.jl/releases/download/LibGFortran-v14.4.2/LibGFortran.v14.4.2.armv6l-linux-musleabihf-libgfortran5.tar.gz"
 [[LibGFortran]]
 arch = "armv7l"
 call_abi = "eabihf"
-git-tree-sha1 = "a045e7be5fb39bb2088c3b49216f44c43e8a15e1"
+git-tree-sha1 = "f9aee950ab1af8d8107c9bebbc492ef8b7d7ed49"
 libc = "glibc"
 libgfortran_version = "5.0.0"
 os = "linux"
 
     [[LibGFortran.download]]
-    sha256 = "938d236d05d7f35872621f964fc3e7a66fd93fc2b064fc8f3db60fdefd9323d3"
-    url = "https://github.com/JuliaBinaryWrappers/LibGFortran_jll.jl/releases/download/LibGFortran-v15.3.0/LibGFortran.v15.3.0.armv7l-linux-gnueabihf-libgfortran5.tar.gz"
+    sha256 = "6fb41d2d3c703f85bd300137a68be3d4db12a506539a26378a030cd56974bd6b"
+    url = "https://github.com/JuliaBinaryWrappers/LibGFortran_jll.jl/releases/download/LibGFortran-v14.4.2/LibGFortran.v14.4.2.armv7l-linux-gnueabihf-libgfortran5.tar.gz"
 [[LibGFortran]]
 arch = "armv7l"
 call_abi = "eabihf"
-git-tree-sha1 = "5f0ce63ad755c9513edbedc7da12a4ffd3124864"
+git-tree-sha1 = "913da43e0efe5077014034e93932fdf5af2456ac"
 libc = "musl"
 libgfortran_version = "5.0.0"
 os = "linux"
 
     [[LibGFortran.download]]
-    sha256 = "344ce2c8bf2f3dc03e636bf5840e7488794f463097542c015d2271d24b4841c9"
-    url = "https://github.com/JuliaBinaryWrappers/LibGFortran_jll.jl/releases/download/LibGFortran-v15.3.0/LibGFortran.v15.3.0.armv7l-linux-musleabihf-libgfortran5.tar.gz"
+    sha256 = "b7d2510e63fc39185b92ab37107ebff39512e8c280ba67c900fb66c8f292a13b"
+    url = "https://github.com/JuliaBinaryWrappers/LibGFortran_jll.jl/releases/download/LibGFortran-v14.4.2/LibGFortran.v14.4.2.armv7l-linux-musleabihf-libgfortran5.tar.gz"
 [[LibGFortran]]
 arch = "i686"
-git-tree-sha1 = "a62365d360dcb998ecf27346bd3106cd1e627cb4"
+git-tree-sha1 = "718d2b9632e70eee58cdec6a8eae2bbf8b896931"
 libc = "glibc"
 libgfortran_version = "5.0.0"
 os = "linux"
 
     [[LibGFortran.download]]
-    sha256 = "c9d22905a22c17b5dc53127370b595bda2f1811ddbcf379d64c723a5c19acaab"
-    url = "https://github.com/JuliaBinaryWrappers/LibGFortran_jll.jl/releases/download/LibGFortran-v15.3.0/LibGFortran.v15.3.0.i686-linux-gnu-libgfortran5.tar.gz"
+    sha256 = "5c70d9a811c5feb94420064b9937cb4f278a2e83cbd67c5a1fb667398e5fac88"
+    url = "https://github.com/JuliaBinaryWrappers/LibGFortran_jll.jl/releases/download/LibGFortran-v14.4.2/LibGFortran.v14.4.2.i686-linux-gnu-libgfortran5.tar.gz"
 [[LibGFortran]]
 arch = "i686"
-git-tree-sha1 = "84c5e9bb7c3533fcaddeec21e083c0ce980143a1"
+git-tree-sha1 = "8e59d729446b3664e34d1f7d57794f05b33628b6"
 libc = "musl"
 libgfortran_version = "5.0.0"
 os = "linux"
 
     [[LibGFortran.download]]
-    sha256 = "6383c8df00c64952ef6927d3825f90094be70a39df9983b6f8ef3a342823af60"
-    url = "https://github.com/JuliaBinaryWrappers/LibGFortran_jll.jl/releases/download/LibGFortran-v15.3.0/LibGFortran.v15.3.0.i686-linux-musl-libgfortran5.tar.gz"
+    sha256 = "6d12542acac69f8458352aeeeca3ac174d764b0e13e93dce3512d0b28cf35d63"
+    url = "https://github.com/JuliaBinaryWrappers/LibGFortran_jll.jl/releases/download/LibGFortran-v14.4.2/LibGFortran.v14.4.2.i686-linux-musl-libgfortran5.tar.gz"
 [[LibGFortran]]
 arch = "i686"
-git-tree-sha1 = "b25e8d84b13c003d5d596b6ce161e77d1e41f309"
+git-tree-sha1 = "3e7936936776bc4b93f64533def322cd06d62efd"
 libc = "msvcrt"
 libgfortran_version = "5.0.0"
 os = "windows"
 
     [[LibGFortran.download]]
-    sha256 = "c77cf0fc5490fc36040059955ba83c1e853570e47e8dc40b824195733992a44c"
-    url = "https://github.com/JuliaBinaryWrappers/LibGFortran_jll.jl/releases/download/LibGFortran-v15.3.0/LibGFortran.v15.3.0.i686-w64-mingw32-libgfortran5.tar.gz"
+    sha256 = "d39c1a86f10a24ebb0ffd5e5a5c7f763adb6aed6344556bed8ca4140600ddc23"
+    url = "https://github.com/JuliaBinaryWrappers/LibGFortran_jll.jl/releases/download/LibGFortran-v14.4.2/LibGFortran.v14.4.2.i686-w64-mingw32-libgfortran5.tar.gz"
 [[LibGFortran]]
 arch = "powerpc64le"
-git-tree-sha1 = "3ecde667a7e23d9030d7359f40be4b17c883f52d"
+git-tree-sha1 = "e4abfe118118871089acfbb37199199e20b8e803"
 libc = "glibc"
 libgfortran_version = "5.0.0"
 os = "linux"
 
     [[LibGFortran.download]]
-    sha256 = "076d94c77c0221e649accf95443eea0ceb7372af206ffab33003bcef20ea7527"
-    url = "https://github.com/JuliaBinaryWrappers/LibGFortran_jll.jl/releases/download/LibGFortran-v15.3.0/LibGFortran.v15.3.0.powerpc64le-linux-gnu-libgfortran5.tar.gz"
+    sha256 = "32d8d844c1407a6450700de9c11000a7dc0c57e6539d91cb29bf2b492dc72725"
+    url = "https://github.com/JuliaBinaryWrappers/LibGFortran_jll.jl/releases/download/LibGFortran-v14.4.2/LibGFortran.v14.4.2.powerpc64le-linux-gnu-libgfortran5.tar.gz"
 [[LibGFortran]]
 arch = "riscv64"
-git-tree-sha1 = "dbbd3a2be613d4a174d4ac0012b2b98991647148"
+git-tree-sha1 = "6b5b929c70f27e9e98380568afa88fb2ac1c7ffb"
 libc = "glibc"
 libgfortran_version = "5.0.0"
 os = "linux"
 
     [[LibGFortran.download]]
-    sha256 = "ba7a83f18497478706f7013361259988d8504df940ff43a6ed38d9e9dd560818"
-    url = "https://github.com/JuliaBinaryWrappers/LibGFortran_jll.jl/releases/download/LibGFortran-v15.3.0/LibGFortran.v15.3.0.riscv64-linux-gnu-libgfortran5.tar.gz"
+    sha256 = "60988063ace90abcb69c6061b7eca2198a073e7bf0c09a49f1f580e8438e72bd"
+    url = "https://github.com/JuliaBinaryWrappers/LibGFortran_jll.jl/releases/download/LibGFortran-v14.4.2/LibGFortran.v14.4.2.riscv64-linux-gnu-libgfortran5.tar.gz"
 [[LibGFortran]]
 arch = "x86_64"
-git-tree-sha1 = "0be7eccd5771a1e0d4187058247392f8ef5410ff"
+git-tree-sha1 = "9033b3c560983b7b36a50ec61a5b04e410a42e1a"
 libgfortran_version = "5.0.0"
 os = "macos"
 os_version = "14.0.0"
 
     [[LibGFortran.download]]
-    sha256 = "2be67886a118252e004e08149d66129c4e457f2b755dcd185a74d66f091f6587"
-    url = "https://github.com/JuliaBinaryWrappers/LibGFortran_jll.jl/releases/download/LibGFortran-v15.3.0/LibGFortran.v15.3.0.x86_64-apple-darwin14-libgfortran5.tar.gz"
+    sha256 = "1bbea813d28ab7884fc2b6b900180f2910d42ec27fcc1a33544ea6f7af12bb27"
+    url = "https://github.com/JuliaBinaryWrappers/LibGFortran_jll.jl/releases/download/LibGFortran-v14.4.2/LibGFortran.v14.4.2.x86_64-apple-darwin14-libgfortran5.tar.gz"
 [[LibGFortran]]
 arch = "x86_64"
-git-tree-sha1 = "5e0f5f20b4f9c09f3d723ea59a075b4c5c76efcb"
+git-tree-sha1 = "adcda34f89ab72ac29978177b989ce6852984867"
 libc = "glibc"
 libgfortran_version = "5.0.0"
 os = "linux"
 
     [[LibGFortran.download]]
-    sha256 = "ce1707dc21f3ba0eb141efab5cba5e3d413114c14043de3d1dd94ae9e841796a"
-    url = "https://github.com/JuliaBinaryWrappers/LibGFortran_jll.jl/releases/download/LibGFortran-v15.3.0/LibGFortran.v15.3.0.x86_64-linux-gnu-libgfortran5.tar.gz"
+    sha256 = "b2be454a0209ab43c937dc6ae0995ad33a4496f75ddd9e70ecf6cfd18acf20ae"
+    url = "https://github.com/JuliaBinaryWrappers/LibGFortran_jll.jl/releases/download/LibGFortran-v14.4.2/LibGFortran.v14.4.2.x86_64-linux-gnu-libgfortran5.tar.gz"
 [[LibGFortran]]
 arch = "x86_64"
-git-tree-sha1 = "3a1fa4884293f9d9390d75660950b7589d28f033"
+git-tree-sha1 = "5f4c4eb13bd9381767265b51b1f48ab94697425d"
 libc = "musl"
 libgfortran_version = "5.0.0"
 os = "linux"
 
     [[LibGFortran.download]]
-    sha256 = "0b85a81a74ac4e34de57b8b5bf0f025b13275fb36ed2f7aa452eedbcfc04d7cb"
-    url = "https://github.com/JuliaBinaryWrappers/LibGFortran_jll.jl/releases/download/LibGFortran-v15.3.0/LibGFortran.v15.3.0.x86_64-linux-musl-libgfortran5.tar.gz"
+    sha256 = "8c28b8f28de490f17fb8f4043da451a8c7e959f838cf7180f041023dc0b31489"
+    url = "https://github.com/JuliaBinaryWrappers/LibGFortran_jll.jl/releases/download/LibGFortran-v14.4.2/LibGFortran.v14.4.2.x86_64-linux-musl-libgfortran5.tar.gz"
 [[LibGFortran]]
 arch = "x86_64"
-git-tree-sha1 = "36a87aa8c308e2a950c8584e1e70f976a5f2d256"
+git-tree-sha1 = "add5f773158b47ed3b7e42a8524aa916adf4e6a1"
 libgfortran_version = "5.0.0"
 os = "freebsd"
 os_version = "14.1.0"
 
     [[LibGFortran.download]]
-    sha256 = "861d89a2731b5a0e18deb8987474516c9341da49686da57f3c81899ccbee131e"
-    url = "https://github.com/JuliaBinaryWrappers/LibGFortran_jll.jl/releases/download/LibGFortran-v15.3.0/LibGFortran.v15.3.0.x86_64-unknown-freebsd14.1-libgfortran5.tar.gz"
+    sha256 = "c122e8a7d61716a748bd569fa9b6cd6a5368f8a33bf2827c2b35743359941afa"
+    url = "https://github.com/JuliaBinaryWrappers/LibGFortran_jll.jl/releases/download/LibGFortran-v14.4.2/LibGFortran.v14.4.2.x86_64-unknown-freebsd14.1-libgfortran5.tar.gz"
 [[LibGFortran]]
 arch = "x86_64"
-git-tree-sha1 = "b979aad4fd282116f544e58899acb00ca54f8cb2"
+git-tree-sha1 = "bb73b0a2d75161e1273e2fc108b28351db6fb71d"
 libc = "msvcrt"
 libgfortran_version = "5.0.0"
 os = "windows"
 
     [[LibGFortran.download]]
-    sha256 = "6ee39ce1990a2d21a46409f241534a5804c62279e171d9a237240424fa08b585"
-    url = "https://github.com/JuliaBinaryWrappers/LibGFortran_jll.jl/releases/download/LibGFortran-v15.3.0/LibGFortran.v15.3.0.x86_64-w64-mingw32-libgfortran5.tar.gz"
+    sha256 = "5511b41e39da90f841156d1c009b3af1212691c628a6c900a8f170ed6ac04be4"
+    url = "https://github.com/JuliaBinaryWrappers/LibGFortran_jll.jl/releases/download/LibGFortran-v14.4.2/LibGFortran.v14.4.2.x86_64-w64-mingw32-libgfortran5.tar.gz"
 
 [[LibGFortran-build_log]]
 arch = "aarch64"
-git-tree-sha1 = "ebebb7b7983adeca88344048a405235c625fd6ff"
+git-tree-sha1 = "bee042622748d861a6ba33e9961fe840e59461d5"
 lazy = true
 libgfortran_version = "5.0.0"
 os = "macos"
 os_version = "20.0.0"
 
     [[LibGFortran-build_log.download]]
-    sha256 = "2629088c4e6056b37b5d059a3ed1214257b50e46dfa227c7d2b93601b199c0b8"
-    url = "https://github.com/JuliaBinaryWrappers/LibGFortran_jll.jl/releases/download/LibGFortran-v15.3.0/LibGFortran-build_log.v15.3.0.aarch64-apple-darwin20-libgfortran5.tar.gz"
+    sha256 = "1c91a775d8ee39c314378ceca06b19b1f6efd83af39bda0bbe4f259eabf23a7d"
+    url = "https://github.com/JuliaBinaryWrappers/LibGFortran_jll.jl/releases/download/LibGFortran-v14.4.2/LibGFortran-build_log.v14.4.2.aarch64-apple-darwin20-libgfortran5.tar.gz"
 [[LibGFortran-build_log]]
 arch = "aarch64"
-git-tree-sha1 = "7f07660df7621ce6392361046aa7556e7d516e29"
+git-tree-sha1 = "b0fbd1c7c0847d9378575c5683ccde90941894fa"
 lazy = true
 libc = "glibc"
 libgfortran_version = "5.0.0"
 os = "linux"
 
     [[LibGFortran-build_log.download]]
-    sha256 = "dfbc721d8729a2a293bd7af51cc4cced22d32e6e37a5a884288161dca72d03c2"
-    url = "https://github.com/JuliaBinaryWrappers/LibGFortran_jll.jl/releases/download/LibGFortran-v15.3.0/LibGFortran-build_log.v15.3.0.aarch64-linux-gnu-libgfortran5.tar.gz"
+    sha256 = "8cc1ed25d35744192722e8652579a744fe3309e3972755e3332142203917a2f8"
+    url = "https://github.com/JuliaBinaryWrappers/LibGFortran_jll.jl/releases/download/LibGFortran-v14.4.2/LibGFortran-build_log.v14.4.2.aarch64-linux-gnu-libgfortran5.tar.gz"
 [[LibGFortran-build_log]]
 arch = "aarch64"
-git-tree-sha1 = "ba246725a013824ada09867b6aab390070c1e7b0"
+git-tree-sha1 = "ef8ceb76c29cc6e996d9a95054de1b307b7a49b2"
 lazy = true
 libc = "musl"
 libgfortran_version = "5.0.0"
 os = "linux"
 
     [[LibGFortran-build_log.download]]
-    sha256 = "738bfbd4646a799e32287a74b15d1aed529e4a71af35f0159631fc1c88a10c72"
-    url = "https://github.com/JuliaBinaryWrappers/LibGFortran_jll.jl/releases/download/LibGFortran-v15.3.0/LibGFortran-build_log.v15.3.0.aarch64-linux-musl-libgfortran5.tar.gz"
+    sha256 = "411dfd35230f54006b0708ed5d961d75776f5e8f2bbc76e18851c8db52933c14"
+    url = "https://github.com/JuliaBinaryWrappers/LibGFortran_jll.jl/releases/download/LibGFortran-v14.4.2/LibGFortran-build_log.v14.4.2.aarch64-linux-musl-libgfortran5.tar.gz"
 [[LibGFortran-build_log]]
 arch = "aarch64"
-git-tree-sha1 = "6945819e1247d033e1e45433a65f40a9187b87fd"
+git-tree-sha1 = "b961c745b49eadf8fa0aee68a1e33060a3fdae6c"
 lazy = true
 libgfortran_version = "5.0.0"
 os = "freebsd"
 os_version = "14.1.0"
 
     [[LibGFortran-build_log.download]]
-    sha256 = "bb26af88c5079958aa1184b7cf270465c0483f20c84cbf194fa35cd2a5ada929"
-    url = "https://github.com/JuliaBinaryWrappers/LibGFortran_jll.jl/releases/download/LibGFortran-v15.3.0/LibGFortran-build_log.v15.3.0.aarch64-unknown-freebsd14.1-libgfortran5.tar.gz"
+    sha256 = "8e7d4da8c30e50dd18efa01f12e223177f8203220e8c98603defee456cf785c1"
+    url = "https://github.com/JuliaBinaryWrappers/LibGFortran_jll.jl/releases/download/LibGFortran-v14.4.2/LibGFortran-build_log.v14.4.2.aarch64-unknown-freebsd14.1-libgfortran5.tar.gz"
 [[LibGFortran-build_log]]
 arch = "armv6l"
 call_abi = "eabihf"
-git-tree-sha1 = "826ca2fe701824df1aa0bbf12ac34be8ced9a5d1"
+git-tree-sha1 = "f9f75a325ea95b96edb687ef376c086b1fcb1a4f"
 lazy = true
 libc = "glibc"
 libgfortran_version = "5.0.0"
 os = "linux"
 
     [[LibGFortran-build_log.download]]
-    sha256 = "57ca9a6bd0c8e75f000e56e272cfa0a61d9a0cc113727f459aee1f4ce224edb0"
-    url = "https://github.com/JuliaBinaryWrappers/LibGFortran_jll.jl/releases/download/LibGFortran-v15.3.0/LibGFortran-build_log.v15.3.0.armv6l-linux-gnueabihf-libgfortran5.tar.gz"
+    sha256 = "3a209d77c47f9c077ea2113e2e1614125d93963638ddfcf9c5b8d969d497659d"
+    url = "https://github.com/JuliaBinaryWrappers/LibGFortran_jll.jl/releases/download/LibGFortran-v14.4.2/LibGFortran-build_log.v14.4.2.armv6l-linux-gnueabihf-libgfortran5.tar.gz"
 [[LibGFortran-build_log]]
 arch = "armv6l"
 call_abi = "eabihf"
-git-tree-sha1 = "3b8629a3db0e5401a1c8dac96aa6bc8d590d3595"
+git-tree-sha1 = "f7f43201bcd6347fd865665f8ab095667f96be7c"
 lazy = true
 libc = "musl"
 libgfortran_version = "5.0.0"
 os = "linux"
 
     [[LibGFortran-build_log.download]]
-    sha256 = "54abbf5a556e1b9a0c7ec23939fa9f5af037603570ad9f90669d3add4f11e2b8"
-    url = "https://github.com/JuliaBinaryWrappers/LibGFortran_jll.jl/releases/download/LibGFortran-v15.3.0/LibGFortran-build_log.v15.3.0.armv6l-linux-musleabihf-libgfortran5.tar.gz"
+    sha256 = "f94abfec3395c23675dbda9275f25a63889c784bddc4ce0aa858347df12d01c9"
+    url = "https://github.com/JuliaBinaryWrappers/LibGFortran_jll.jl/releases/download/LibGFortran-v14.4.2/LibGFortran-build_log.v14.4.2.armv6l-linux-musleabihf-libgfortran5.tar.gz"
 [[LibGFortran-build_log]]
 arch = "armv7l"
 call_abi = "eabihf"
-git-tree-sha1 = "226af2f918db7b6f28eeb54cef44ea323fd1e624"
+git-tree-sha1 = "e7a1730e44f90037722de871596280dd4bcc1a8a"
 lazy = true
 libc = "glibc"
 libgfortran_version = "5.0.0"
 os = "linux"
 
     [[LibGFortran-build_log.download]]
-    sha256 = "f2812b847afd6512f3ccd5b714c2352ededc025eed44dc584f7102b4088f66cb"
-    url = "https://github.com/JuliaBinaryWrappers/LibGFortran_jll.jl/releases/download/LibGFortran-v15.3.0/LibGFortran-build_log.v15.3.0.armv7l-linux-gnueabihf-libgfortran5.tar.gz"
+    sha256 = "709eb6f503832b80bb32744d7eb699152d206f55daa4993209c4e3a87264a9e9"
+    url = "https://github.com/JuliaBinaryWrappers/LibGFortran_jll.jl/releases/download/LibGFortran-v14.4.2/LibGFortran-build_log.v14.4.2.armv7l-linux-gnueabihf-libgfortran5.tar.gz"
 [[LibGFortran-build_log]]
 arch = "armv7l"
 call_abi = "eabihf"
-git-tree-sha1 = "c042da2f782fcd33e8658c5c6a6668fc98d80d0a"
+git-tree-sha1 = "15a4b3e561579d30b78754ba54597ae0f409137e"
 lazy = true
 libc = "musl"
 libgfortran_version = "5.0.0"
 os = "linux"
 
     [[LibGFortran-build_log.download]]
-    sha256 = "787dc15691fcdb778bb50bfb838fdb7fe5c8d6b53ad9691254074fb4248a41c7"
-    url = "https://github.com/JuliaBinaryWrappers/LibGFortran_jll.jl/releases/download/LibGFortran-v15.3.0/LibGFortran-build_log.v15.3.0.armv7l-linux-musleabihf-libgfortran5.tar.gz"
+    sha256 = "0010794b5f3bb48ed1c1090e5fc246b22079b488ec5bd9a67b0a7eb88c635a25"
+    url = "https://github.com/JuliaBinaryWrappers/LibGFortran_jll.jl/releases/download/LibGFortran-v14.4.2/LibGFortran-build_log.v14.4.2.armv7l-linux-musleabihf-libgfortran5.tar.gz"
 [[LibGFortran-build_log]]
 arch = "i686"
-git-tree-sha1 = "824cd632661701430fdda594a35163e5453893b9"
+git-tree-sha1 = "40673b3986d2303896e333e791004b35ad477191"
 lazy = true
 libc = "glibc"
 libgfortran_version = "5.0.0"
 os = "linux"
 
     [[LibGFortran-build_log.download]]
-    sha256 = "6ab5889cc4a99a2db119339128acb0ff97393a80a0ae884ea87b89fe5c127cad"
-    url = "https://github.com/JuliaBinaryWrappers/LibGFortran_jll.jl/releases/download/LibGFortran-v15.3.0/LibGFortran-build_log.v15.3.0.i686-linux-gnu-libgfortran5.tar.gz"
+    sha256 = "f6dfa8f6f4b696a01b2b092b65427014acd034631df9cc9274156f3e016cd253"
+    url = "https://github.com/JuliaBinaryWrappers/LibGFortran_jll.jl/releases/download/LibGFortran-v14.4.2/LibGFortran-build_log.v14.4.2.i686-linux-gnu-libgfortran5.tar.gz"
 [[LibGFortran-build_log]]
 arch = "i686"
-git-tree-sha1 = "1c0bedfb286031e3fabe2b124fa28b5a4f0785da"
+git-tree-sha1 = "6815ef558bdcadcf37a722dea496f124741b65a6"
 lazy = true
 libc = "musl"
 libgfortran_version = "5.0.0"
 os = "linux"
 
     [[LibGFortran-build_log.download]]
-    sha256 = "c4d38a69216579734ba906c7a8d6f0693366eb822a9100893081805ddb33998d"
-    url = "https://github.com/JuliaBinaryWrappers/LibGFortran_jll.jl/releases/download/LibGFortran-v15.3.0/LibGFortran-build_log.v15.3.0.i686-linux-musl-libgfortran5.tar.gz"
+    sha256 = "1c802c27526a806e4a311350f09be57d1cc22ac6a2e5930101ecea1849e82f31"
+    url = "https://github.com/JuliaBinaryWrappers/LibGFortran_jll.jl/releases/download/LibGFortran-v14.4.2/LibGFortran-build_log.v14.4.2.i686-linux-musl-libgfortran5.tar.gz"
 [[LibGFortran-build_log]]
 arch = "i686"
-git-tree-sha1 = "4698e13720f679c348b31b2b1824d3884272079b"
+git-tree-sha1 = "7a62abb029b31435a5589f239f53bb23419bf67b"
 lazy = true
 libc = "msvcrt"
 libgfortran_version = "5.0.0"
 os = "windows"
 
     [[LibGFortran-build_log.download]]
-    sha256 = "119d89ac3eca5a14920b6f6fb139d0ce139e0f9981edd71958be2526592cf60f"
-    url = "https://github.com/JuliaBinaryWrappers/LibGFortran_jll.jl/releases/download/LibGFortran-v15.3.0/LibGFortran-build_log.v15.3.0.i686-w64-mingw32-libgfortran5.tar.gz"
+    sha256 = "fe8a252546cefeea95aa2548bdb4c14cb28a78d99db59c89c3ff73e75db29a93"
+    url = "https://github.com/JuliaBinaryWrappers/LibGFortran_jll.jl/releases/download/LibGFortran-v14.4.2/LibGFortran-build_log.v14.4.2.i686-w64-mingw32-libgfortran5.tar.gz"
 [[LibGFortran-build_log]]
 arch = "powerpc64le"
-git-tree-sha1 = "116ca29477b1bc83c7d08aa44772dae91ca162a6"
+git-tree-sha1 = "b8386535296785fb8a75818bfa4402a320babf29"
 lazy = true
 libc = "glibc"
 libgfortran_version = "5.0.0"
 os = "linux"
 
     [[LibGFortran-build_log.download]]
-    sha256 = "d93a6d752c5cebc1367be9fc1079ebf61e6074366d541f272963970a68d48d18"
-    url = "https://github.com/JuliaBinaryWrappers/LibGFortran_jll.jl/releases/download/LibGFortran-v15.3.0/LibGFortran-build_log.v15.3.0.powerpc64le-linux-gnu-libgfortran5.tar.gz"
+    sha256 = "69b9aa1ddd02a200d09cd08a89a13f535a2618777dd126594ee8e95a02c6feba"
+    url = "https://github.com/JuliaBinaryWrappers/LibGFortran_jll.jl/releases/download/LibGFortran-v14.4.2/LibGFortran-build_log.v14.4.2.powerpc64le-linux-gnu-libgfortran5.tar.gz"
 [[LibGFortran-build_log]]
 arch = "riscv64"
-git-tree-sha1 = "15609af5fc55e2bd48987ff6b8714f16ec5011a0"
+git-tree-sha1 = "ef535a8ecb88445944b8740b5f91a5ed08f581be"
 lazy = true
 libc = "glibc"
 libgfortran_version = "5.0.0"
 os = "linux"
 
     [[LibGFortran-build_log.download]]
-    sha256 = "a8a2c5d4434a7dde3f263fb9a28ace3bfc12034097afdb2ac6a24a6ee4118895"
-    url = "https://github.com/JuliaBinaryWrappers/LibGFortran_jll.jl/releases/download/LibGFortran-v15.3.0/LibGFortran-build_log.v15.3.0.riscv64-linux-gnu-libgfortran5.tar.gz"
+    sha256 = "de0662ecb7335127da8dbbbe044502e00ba63b3cd042a403fda031670cac28ad"
+    url = "https://github.com/JuliaBinaryWrappers/LibGFortran_jll.jl/releases/download/LibGFortran-v14.4.2/LibGFortran-build_log.v14.4.2.riscv64-linux-gnu-libgfortran5.tar.gz"
 [[LibGFortran-build_log]]
 arch = "x86_64"
-git-tree-sha1 = "a28eee639f759c4ee49fb9e2c72778ef73f32ee0"
+git-tree-sha1 = "f099b8cbfa75f611413289d65bcb41efb6faa69a"
 lazy = true
 libgfortran_version = "5.0.0"
 os = "macos"
 os_version = "14.0.0"
 
     [[LibGFortran-build_log.download]]
-    sha256 = "3369e253780a649e5325f9ec59fa08d45774fb4896207475f91d107510af5aa7"
-    url = "https://github.com/JuliaBinaryWrappers/LibGFortran_jll.jl/releases/download/LibGFortran-v15.3.0/LibGFortran-build_log.v15.3.0.x86_64-apple-darwin14-libgfortran5.tar.gz"
+    sha256 = "347f9417af15b30d9d1e95143021a59d3a4f18e7ae713e50802e36e81a42dd33"
+    url = "https://github.com/JuliaBinaryWrappers/LibGFortran_jll.jl/releases/download/LibGFortran-v14.4.2/LibGFortran-build_log.v14.4.2.x86_64-apple-darwin14-libgfortran5.tar.gz"
 [[LibGFortran-build_log]]
 arch = "x86_64"
-git-tree-sha1 = "094443fc9f317cbe5da3d34a1aefec3991a1c1ff"
+git-tree-sha1 = "2d1f813dae72349e348980feee6986e484ba7210"
 lazy = true
 libc = "glibc"
 libgfortran_version = "5.0.0"
 os = "linux"
 
     [[LibGFortran-build_log.download]]
-    sha256 = "5c7dfd4f1b8acc4ac4a6dbf722bdb18cc63cc5c8f1d86a3c5c067fbede3b750e"
-    url = "https://github.com/JuliaBinaryWrappers/LibGFortran_jll.jl/releases/download/LibGFortran-v15.3.0/LibGFortran-build_log.v15.3.0.x86_64-linux-gnu-libgfortran5.tar.gz"
+    sha256 = "0155c0a628209bb1f87a8233995d40ec8503f48a5baf1d3e05af196d80fef1cd"
+    url = "https://github.com/JuliaBinaryWrappers/LibGFortran_jll.jl/releases/download/LibGFortran-v14.4.2/LibGFortran-build_log.v14.4.2.x86_64-linux-gnu-libgfortran5.tar.gz"
 [[LibGFortran-build_log]]
 arch = "x86_64"
-git-tree-sha1 = "ab1f172d8139660a72ac86a80850229af64a0c52"
+git-tree-sha1 = "dd03a4b8c476ee81af5436d94464b0e97e7e60cf"
 lazy = true
 libc = "musl"
 libgfortran_version = "5.0.0"
 os = "linux"
 
     [[LibGFortran-build_log.download]]
-    sha256 = "3700a94ad396285e9b1b84e94ce1faba8458099bfdccbba5a42d95ad5bb23e76"
-    url = "https://github.com/JuliaBinaryWrappers/LibGFortran_jll.jl/releases/download/LibGFortran-v15.3.0/LibGFortran-build_log.v15.3.0.x86_64-linux-musl-libgfortran5.tar.gz"
+    sha256 = "624b1111a56383f2e27348a856b9cb8adc784d6c5b48af33c99f8496b4b47c14"
+    url = "https://github.com/JuliaBinaryWrappers/LibGFortran_jll.jl/releases/download/LibGFortran-v14.4.2/LibGFortran-build_log.v14.4.2.x86_64-linux-musl-libgfortran5.tar.gz"
 [[LibGFortran-build_log]]
 arch = "x86_64"
-git-tree-sha1 = "726315ef7735e619c6b536f16ccaf3e38e407594"
+git-tree-sha1 = "3a25030a1f3590f05ff2e5ddd80e5caed7417e54"
 lazy = true
 libgfortran_version = "5.0.0"
 os = "freebsd"
 os_version = "14.1.0"
 
     [[LibGFortran-build_log.download]]
-    sha256 = "656429a1d6bdc8e80f2944a1847a9c7055658b521df0634147e3c5a2b9e60c44"
-    url = "https://github.com/JuliaBinaryWrappers/LibGFortran_jll.jl/releases/download/LibGFortran-v15.3.0/LibGFortran-build_log.v15.3.0.x86_64-unknown-freebsd14.1-libgfortran5.tar.gz"
+    sha256 = "223a0827b1eefbef12c1139a14115a80e3ff3b20d5d5e6d5760d49be3290ec11"
+    url = "https://github.com/JuliaBinaryWrappers/LibGFortran_jll.jl/releases/download/LibGFortran-v14.4.2/LibGFortran-build_log.v14.4.2.x86_64-unknown-freebsd14.1-libgfortran5.tar.gz"
 [[LibGFortran-build_log]]
 arch = "x86_64"
-git-tree-sha1 = "edc409f28087f4a4af0f717ac8f51b7c13ed5a14"
+git-tree-sha1 = "6050f3935649d4ca055d16b9631c6c0a8378cd1b"
 lazy = true
 libc = "msvcrt"
 libgfortran_version = "5.0.0"
 os = "windows"
 
     [[LibGFortran-build_log.download]]
-    sha256 = "90050cdc5ff2b7ea379415d04574a4a8ffd4c7004f02f9459852f59f5c5ac1c4"
-    url = "https://github.com/JuliaBinaryWrappers/LibGFortran_jll.jl/releases/download/LibGFortran-v15.3.0/LibGFortran-build_log.v15.3.0.x86_64-w64-mingw32-libgfortran5.tar.gz"
+    sha256 = "19041b5f34c5b1ee6b6cb591f34f25f41bad8e539966e371d5c5942d1c3ea626"
+    url = "https://github.com/JuliaBinaryWrappers/LibGFortran_jll.jl/releases/download/LibGFortran-v14.4.2/LibGFortran-build_log.v14.4.2.x86_64-w64-mingw32-libgfortran5.tar.gz"
 
 [[LibGFortran-extract_log]]
 arch = "aarch64"
-git-tree-sha1 = "902c5b6278147ce5e1f5a872b42d59cc38dfd135"
+git-tree-sha1 = "db74c14f1587653adc0c9a2c75778c45742d12ae"
 lazy = true
 libgfortran_version = "5.0.0"
 os = "macos"
 os_version = "20.0.0"
 
     [[LibGFortran-extract_log.download]]
-    sha256 = "42fc5ebf84d35b20a34e5f40d003126858dc56d657c145032827c17b08d37dd0"
-    url = "https://github.com/JuliaBinaryWrappers/LibGFortran_jll.jl/releases/download/LibGFortran-v15.3.0/LibGFortran-extract_log.v15.3.0.aarch64-apple-darwin20-libgfortran5.tar.gz"
+    sha256 = "1a9904b3c615c69e00c7d6beccc6b4efb3e68066a1c29dc8dde7c8fc0f38bf3b"
+    url = "https://github.com/JuliaBinaryWrappers/LibGFortran_jll.jl/releases/download/LibGFortran-v14.4.2/LibGFortran-extract_log.v14.4.2.aarch64-apple-darwin20-libgfortran5.tar.gz"
 [[LibGFortran-extract_log]]
 arch = "aarch64"
-git-tree-sha1 = "d48d9d9565d7ed1d2f21d27f2b5cf7a131459bdb"
+git-tree-sha1 = "db468a337354a7866e11b0a7bdb1d4d722ff3891"
 lazy = true
 libc = "glibc"
 libgfortran_version = "5.0.0"
 os = "linux"
 
     [[LibGFortran-extract_log.download]]
-    sha256 = "d0faa7b39ada52686870ddf66c73faa97b9fe97f957fef74f939e0f5a422690c"
-    url = "https://github.com/JuliaBinaryWrappers/LibGFortran_jll.jl/releases/download/LibGFortran-v15.3.0/LibGFortran-extract_log.v15.3.0.aarch64-linux-gnu-libgfortran5.tar.gz"
+    sha256 = "af5be2fb9a2c88f09e4d99eafca1f5d3b7b5d741ed7750f2aa79af620dadf0de"
+    url = "https://github.com/JuliaBinaryWrappers/LibGFortran_jll.jl/releases/download/LibGFortran-v14.4.2/LibGFortran-extract_log.v14.4.2.aarch64-linux-gnu-libgfortran5.tar.gz"
 [[LibGFortran-extract_log]]
 arch = "aarch64"
-git-tree-sha1 = "c38e11c0b41eddfbce1d1edb01624adbcfc6093f"
+git-tree-sha1 = "2bcad56b12522eb5da13a48c31f9bfc208cd28f5"
 lazy = true
 libc = "musl"
 libgfortran_version = "5.0.0"
 os = "linux"
 
     [[LibGFortran-extract_log.download]]
-    sha256 = "30af60d82e0b8c5b15c429b35847d73023394e67b7ba5bf15ee6c2a3ddbbb9a0"
-    url = "https://github.com/JuliaBinaryWrappers/LibGFortran_jll.jl/releases/download/LibGFortran-v15.3.0/LibGFortran-extract_log.v15.3.0.aarch64-linux-musl-libgfortran5.tar.gz"
+    sha256 = "eb9e6413df6eb20b049600ea02bf0df8549af88708832d49e056971a6c348683"
+    url = "https://github.com/JuliaBinaryWrappers/LibGFortran_jll.jl/releases/download/LibGFortran-v14.4.2/LibGFortran-extract_log.v14.4.2.aarch64-linux-musl-libgfortran5.tar.gz"
 [[LibGFortran-extract_log]]
 arch = "aarch64"
-git-tree-sha1 = "d803862dc6a35279cf8a4d2ca890dd2c97c3fc7a"
+git-tree-sha1 = "f643410009ce533650cb934825d353dac8ddc43c"
 lazy = true
 libgfortran_version = "5.0.0"
 os = "freebsd"
 os_version = "14.1.0"
 
     [[LibGFortran-extract_log.download]]
-    sha256 = "b043746b795e09029ea5bb7866c59208fbd71f3b0b6f40e380bcc5e3c2fec148"
-    url = "https://github.com/JuliaBinaryWrappers/LibGFortran_jll.jl/releases/download/LibGFortran-v15.3.0/LibGFortran-extract_log.v15.3.0.aarch64-unknown-freebsd14.1-libgfortran5.tar.gz"
+    sha256 = "d24ccf0801daad3a2496ddb9d047c2869d8deff880185b2bae9e397099c5eb1c"
+    url = "https://github.com/JuliaBinaryWrappers/LibGFortran_jll.jl/releases/download/LibGFortran-v14.4.2/LibGFortran-extract_log.v14.4.2.aarch64-unknown-freebsd14.1-libgfortran5.tar.gz"
 [[LibGFortran-extract_log]]
 arch = "armv6l"
 call_abi = "eabihf"
-git-tree-sha1 = "61cf753b01b5660014c7ca036455e83b354f8059"
+git-tree-sha1 = "fe8d27e612aa7782fe487be77c924df7c8e2e239"
 lazy = true
 libc = "glibc"
 libgfortran_version = "5.0.0"
 os = "linux"
 
     [[LibGFortran-extract_log.download]]
-    sha256 = "0405b6a1cc23a28c32ae758deafd44e5edbead942bcaff572958ce1684f835f5"
-    url = "https://github.com/JuliaBinaryWrappers/LibGFortran_jll.jl/releases/download/LibGFortran-v15.3.0/LibGFortran-extract_log.v15.3.0.armv6l-linux-gnueabihf-libgfortran5.tar.gz"
+    sha256 = "1c5b3741e0e98b6356d63923834304b38fb017930fd88cdfea00380700057dc1"
+    url = "https://github.com/JuliaBinaryWrappers/LibGFortran_jll.jl/releases/download/LibGFortran-v14.4.2/LibGFortran-extract_log.v14.4.2.armv6l-linux-gnueabihf-libgfortran5.tar.gz"
 [[LibGFortran-extract_log]]
 arch = "armv6l"
 call_abi = "eabihf"
-git-tree-sha1 = "d6ec64380665463bcd72b61ba4fe549e7ffe1ff1"
+git-tree-sha1 = "14dbcafef8ee0899d1be2c4daeb72ac1c2a65e60"
 lazy = true
 libc = "musl"
 libgfortran_version = "5.0.0"
 os = "linux"
 
     [[LibGFortran-extract_log.download]]
-    sha256 = "0bd235d58edacf713478e5bd956b304dbd7b5fa9dde16a54a1293fab6ba96d3f"
-    url = "https://github.com/JuliaBinaryWrappers/LibGFortran_jll.jl/releases/download/LibGFortran-v15.3.0/LibGFortran-extract_log.v15.3.0.armv6l-linux-musleabihf-libgfortran5.tar.gz"
+    sha256 = "95bd77e8918b46c58bd082c91a490e28887397562a4002fab8605e0246389645"
+    url = "https://github.com/JuliaBinaryWrappers/LibGFortran_jll.jl/releases/download/LibGFortran-v14.4.2/LibGFortran-extract_log.v14.4.2.armv6l-linux-musleabihf-libgfortran5.tar.gz"
 [[LibGFortran-extract_log]]
 arch = "armv7l"
 call_abi = "eabihf"
-git-tree-sha1 = "28b38c3dadccf600429aa2c62421f09012065418"
+git-tree-sha1 = "0315fb63aa205477231ce39ba3b3750e72a612ea"
 lazy = true
 libc = "glibc"
 libgfortran_version = "5.0.0"
 os = "linux"
 
     [[LibGFortran-extract_log.download]]
-    sha256 = "197e32f9aa8728e89f37e6564e23a094c5d05e1a4c4796b35b654e8d278057c2"
-    url = "https://github.com/JuliaBinaryWrappers/LibGFortran_jll.jl/releases/download/LibGFortran-v15.3.0/LibGFortran-extract_log.v15.3.0.armv7l-linux-gnueabihf-libgfortran5.tar.gz"
+    sha256 = "96eb55810f05710416658db70401939a782e8e5cdd37b64f0aa98b4f91f28a46"
+    url = "https://github.com/JuliaBinaryWrappers/LibGFortran_jll.jl/releases/download/LibGFortran-v14.4.2/LibGFortran-extract_log.v14.4.2.armv7l-linux-gnueabihf-libgfortran5.tar.gz"
 [[LibGFortran-extract_log]]
 arch = "armv7l"
 call_abi = "eabihf"
-git-tree-sha1 = "d520802bab8a46c04b16eb2088c96f1a12e119e7"
+git-tree-sha1 = "75602344aaa3bea384d7ef6ceee0b958ad9cb594"
 lazy = true
 libc = "musl"
 libgfortran_version = "5.0.0"
 os = "linux"
 
     [[LibGFortran-extract_log.download]]
-    sha256 = "14c07f943d8bacfff6fe2eae38b75945f10aa5470268eae64a60a117f020cf9f"
-    url = "https://github.com/JuliaBinaryWrappers/LibGFortran_jll.jl/releases/download/LibGFortran-v15.3.0/LibGFortran-extract_log.v15.3.0.armv7l-linux-musleabihf-libgfortran5.tar.gz"
+    sha256 = "53c51616eb5664c56dd558e854597a37bd161101a11797caf9207d0456cbaf83"
+    url = "https://github.com/JuliaBinaryWrappers/LibGFortran_jll.jl/releases/download/LibGFortran-v14.4.2/LibGFortran-extract_log.v14.4.2.armv7l-linux-musleabihf-libgfortran5.tar.gz"
 [[LibGFortran-extract_log]]
 arch = "i686"
-git-tree-sha1 = "5e1a0e114c45151f9f4d60f7ce64bc5a095451d3"
+git-tree-sha1 = "e80ef1c859a72efb0d2f310298efa7cd420e018b"
 lazy = true
 libc = "glibc"
 libgfortran_version = "5.0.0"
 os = "linux"
 
     [[LibGFortran-extract_log.download]]
-    sha256 = "06abd07b64b72f9e8018bb9f432951ab54d3a4b39bc093570946010578fed0d8"
-    url = "https://github.com/JuliaBinaryWrappers/LibGFortran_jll.jl/releases/download/LibGFortran-v15.3.0/LibGFortran-extract_log.v15.3.0.i686-linux-gnu-libgfortran5.tar.gz"
+    sha256 = "e2beaa0b346559f1ce963a2d1119639a94e258e95ddb60080640a02dff45ae45"
+    url = "https://github.com/JuliaBinaryWrappers/LibGFortran_jll.jl/releases/download/LibGFortran-v14.4.2/LibGFortran-extract_log.v14.4.2.i686-linux-gnu-libgfortran5.tar.gz"
 [[LibGFortran-extract_log]]
 arch = "i686"
-git-tree-sha1 = "4124b8f4acaec932e8b0bc5b79874c0570a5d39a"
+git-tree-sha1 = "f19163e37fab5dfb817be16dfcd2866da29dfb85"
 lazy = true
 libc = "musl"
 libgfortran_version = "5.0.0"
 os = "linux"
 
     [[LibGFortran-extract_log.download]]
-    sha256 = "cfee51926b81c365c7d26d23f06234cd191222149fe2edd8c9949ba8e9b4e7b4"
-    url = "https://github.com/JuliaBinaryWrappers/LibGFortran_jll.jl/releases/download/LibGFortran-v15.3.0/LibGFortran-extract_log.v15.3.0.i686-linux-musl-libgfortran5.tar.gz"
+    sha256 = "3bfc8bc8e1e82285fc28367577901be336ffaf081b020c94c446620f97f8cd83"
+    url = "https://github.com/JuliaBinaryWrappers/LibGFortran_jll.jl/releases/download/LibGFortran-v14.4.2/LibGFortran-extract_log.v14.4.2.i686-linux-musl-libgfortran5.tar.gz"
 [[LibGFortran-extract_log]]
 arch = "i686"
-git-tree-sha1 = "b9a13b99ff32ceafa4c2391bdf882648ab8ec69c"
+git-tree-sha1 = "da6cdd9366e34a7a6d015c45e3c7dfe631981f45"
 lazy = true
 libc = "msvcrt"
 libgfortran_version = "5.0.0"
 os = "windows"
 
     [[LibGFortran-extract_log.download]]
-    sha256 = "9ff6017dfb0e51b0e7cb6c1c30cee28aed8f40f1395aecdef7288792a4c2195d"
-    url = "https://github.com/JuliaBinaryWrappers/LibGFortran_jll.jl/releases/download/LibGFortran-v15.3.0/LibGFortran-extract_log.v15.3.0.i686-w64-mingw32-libgfortran5.tar.gz"
+    sha256 = "668b3e057df0d04e4388967cadd7d90c9ae05c6a3b6090e1f119d62acd5ac828"
+    url = "https://github.com/JuliaBinaryWrappers/LibGFortran_jll.jl/releases/download/LibGFortran-v14.4.2/LibGFortran-extract_log.v14.4.2.i686-w64-mingw32-libgfortran5.tar.gz"
 [[LibGFortran-extract_log]]
 arch = "powerpc64le"
-git-tree-sha1 = "49a90a19acd26403943f7c76fa4f72fdd64bfe69"
+git-tree-sha1 = "23b9a722a75a7882648fa31935b15e3895901cfa"
 lazy = true
 libc = "glibc"
 libgfortran_version = "5.0.0"
 os = "linux"
 
     [[LibGFortran-extract_log.download]]
-    sha256 = "b84ba18a8dab4a18cf28f10dc8ddd620cc13f35bfefefaded760af9cb0d8b730"
-    url = "https://github.com/JuliaBinaryWrappers/LibGFortran_jll.jl/releases/download/LibGFortran-v15.3.0/LibGFortran-extract_log.v15.3.0.powerpc64le-linux-gnu-libgfortran5.tar.gz"
+    sha256 = "113eeba6ab746f96ffe83aeceb7acbf394209fe2e0110d2fca209cb5508f6cd1"
+    url = "https://github.com/JuliaBinaryWrappers/LibGFortran_jll.jl/releases/download/LibGFortran-v14.4.2/LibGFortran-extract_log.v14.4.2.powerpc64le-linux-gnu-libgfortran5.tar.gz"
 [[LibGFortran-extract_log]]
 arch = "riscv64"
-git-tree-sha1 = "3cd718682f6490f8fd03a915450be2443429c945"
+git-tree-sha1 = "dc0341ecc6b8bd61a01e2c31541a649d9f930f0f"
 lazy = true
 libc = "glibc"
 libgfortran_version = "5.0.0"
 os = "linux"
 
     [[LibGFortran-extract_log.download]]
-    sha256 = "78222b25d84c027f173b10d922902284a4115a524db3769c9bc6df19e8e14d93"
-    url = "https://github.com/JuliaBinaryWrappers/LibGFortran_jll.jl/releases/download/LibGFortran-v15.3.0/LibGFortran-extract_log.v15.3.0.riscv64-linux-gnu-libgfortran5.tar.gz"
+    sha256 = "6852a431bbc176ac0542cad2fb93639ecc8488b45228ecc4535d2e5d4f2c327d"
+    url = "https://github.com/JuliaBinaryWrappers/LibGFortran_jll.jl/releases/download/LibGFortran-v14.4.2/LibGFortran-extract_log.v14.4.2.riscv64-linux-gnu-libgfortran5.tar.gz"
 [[LibGFortran-extract_log]]
 arch = "x86_64"
-git-tree-sha1 = "c6feed4be3b2e662035f0f2f0a52c452f07ef785"
+git-tree-sha1 = "65d820e8ee55c3f0f217ee8f29587614ecfd71f0"
 lazy = true
 libgfortran_version = "5.0.0"
 os = "macos"
 os_version = "14.0.0"
 
     [[LibGFortran-extract_log.download]]
-    sha256 = "1c8a66c1eaec4bd5ec734d6b7b41bf3a832fbe9e5e137722baf7cd50df3f5514"
-    url = "https://github.com/JuliaBinaryWrappers/LibGFortran_jll.jl/releases/download/LibGFortran-v15.3.0/LibGFortran-extract_log.v15.3.0.x86_64-apple-darwin14-libgfortran5.tar.gz"
+    sha256 = "abdaf6741d1ea296ea54430155b327be86bcb6bc82d60907300f9a5435095157"
+    url = "https://github.com/JuliaBinaryWrappers/LibGFortran_jll.jl/releases/download/LibGFortran-v14.4.2/LibGFortran-extract_log.v14.4.2.x86_64-apple-darwin14-libgfortran5.tar.gz"
 [[LibGFortran-extract_log]]
 arch = "x86_64"
-git-tree-sha1 = "692988bc2ccd2ca794c6252bac1b5b4abb07c566"
+git-tree-sha1 = "0bc0a8d4df533d2886a5a731d5e190921815cc14"
 lazy = true
 libc = "glibc"
 libgfortran_version = "5.0.0"
 os = "linux"
 
     [[LibGFortran-extract_log.download]]
-    sha256 = "640335495711388c7db10f5722c5dd537eb85732a9eef3206cec18f36b692a37"
-    url = "https://github.com/JuliaBinaryWrappers/LibGFortran_jll.jl/releases/download/LibGFortran-v15.3.0/LibGFortran-extract_log.v15.3.0.x86_64-linux-gnu-libgfortran5.tar.gz"
+    sha256 = "98cd9f0c0d078b7118721e2008e48f3c668e2b5d17ca73da78eba83f11a9d201"
+    url = "https://github.com/JuliaBinaryWrappers/LibGFortran_jll.jl/releases/download/LibGFortran-v14.4.2/LibGFortran-extract_log.v14.4.2.x86_64-linux-gnu-libgfortran5.tar.gz"
 [[LibGFortran-extract_log]]
 arch = "x86_64"
-git-tree-sha1 = "ec5512a6ece395f5efad032e55fb9a246d90d658"
+git-tree-sha1 = "762844431b84d8e3037ba2822d83b0fa6b0de1c8"
 lazy = true
 libc = "musl"
 libgfortran_version = "5.0.0"
 os = "linux"
 
     [[LibGFortran-extract_log.download]]
-    sha256 = "cd67425391c6704dcde2fd6606298bdc89ec786b1bd021eabe46a8e3e22f4aaf"
-    url = "https://github.com/JuliaBinaryWrappers/LibGFortran_jll.jl/releases/download/LibGFortran-v15.3.0/LibGFortran-extract_log.v15.3.0.x86_64-linux-musl-libgfortran5.tar.gz"
+    sha256 = "d0bdb142557891ac6f5ac53c33642383c32c5435e94d08a54f53dc4d5f25c294"
+    url = "https://github.com/JuliaBinaryWrappers/LibGFortran_jll.jl/releases/download/LibGFortran-v14.4.2/LibGFortran-extract_log.v14.4.2.x86_64-linux-musl-libgfortran5.tar.gz"
 [[LibGFortran-extract_log]]
 arch = "x86_64"
-git-tree-sha1 = "729e0bb4342bf56b24131e2511072b54f22a8951"
+git-tree-sha1 = "42e6d3370b03011cd0bcf3d9e7f21ffd84c1546f"
 lazy = true
 libgfortran_version = "5.0.0"
 os = "freebsd"
 os_version = "14.1.0"
 
     [[LibGFortran-extract_log.download]]
-    sha256 = "c921a5eba4258fdc244a39cd772a4287f631b93152e6939e8d2939058d13dbf7"
-    url = "https://github.com/JuliaBinaryWrappers/LibGFortran_jll.jl/releases/download/LibGFortran-v15.3.0/LibGFortran-extract_log.v15.3.0.x86_64-unknown-freebsd14.1-libgfortran5.tar.gz"
+    sha256 = "4ba0bac8f8f5ca27bf2947042b2b238e647be067c0b8dcdfa151f8abfbb15077"
+    url = "https://github.com/JuliaBinaryWrappers/LibGFortran_jll.jl/releases/download/LibGFortran-v14.4.2/LibGFortran-extract_log.v14.4.2.x86_64-unknown-freebsd14.1-libgfortran5.tar.gz"
 [[LibGFortran-extract_log]]
 arch = "x86_64"
-git-tree-sha1 = "44f8ac9c906494f4378f9ac14bff0cc6b3830166"
+git-tree-sha1 = "8ebaa40ce31f0e2e3892979d5f20c3f183c76f9c"
 lazy = true
 libc = "msvcrt"
 libgfortran_version = "5.0.0"
 os = "windows"
 
     [[LibGFortran-extract_log.download]]
-    sha256 = "2c9229bb90e74946dfd73df56414fc1db8c37e41fa3ea45eff285aa40f53c7b9"
-    url = "https://github.com/JuliaBinaryWrappers/LibGFortran_jll.jl/releases/download/LibGFortran-v15.3.0/LibGFortran-extract_log.v15.3.0.x86_64-w64-mingw32-libgfortran5.tar.gz"
+    sha256 = "5008dd6831dc314c0c8c03e8b7a287b52f1cb45544c9d590da2f8caba50770fe"
+    url = "https://github.com/JuliaBinaryWrappers/LibGFortran_jll.jl/releases/download/LibGFortran-v14.4.2/LibGFortran-extract_log.v14.4.2.x86_64-w64-mingw32-libgfortran5.tar.gz"
